@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f2a6b">
+<meta name="description" content="महाराष्ट्रातील शिक्षक भरतीची मोफत तयारी · Free preparation guide for teacher recruitment in Maharashtra">
+<meta property="og:title" content="शिक्षक भरती मार्गदर्शक · Teacher Recruitment Guide">
+<meta property="og:description" content="MAHA TET · TAIT · PAVITRA — तुमचा रोड मॅप, सराव आणि प्रश्नपत्रिका. मोफत.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>शिक्षक भरती मार्गदर्शक</title>
+<style>
+@font-face{font-family:Mukta;src:url(fonts/Mukta-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Mukta;src:url(fonts/Mukta-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+:root{--brand:#1f2a6b;--brand2:#4338ca;--accent:#f59e0b;--bg:#f6f6fc;--card:#fff;--text:#1b1d2e;--muted:#5b6078;--line:#e3e4f0;--soft:#eef0fd;--good:#146c43;--good-bg:#e1f4e9;--bad:#a61b1b;--bad-bg:#fde8e8;--warn-bg:#fff5dc;--warn:#7a4b00}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html[lang=mr] .en,html[lang=en] .mr{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Mukta,"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;font-size:18px;line-height:1.6;overflow-wrap:break-word}
+a{color:var(--brand2);font-weight:700}
+h1,h2,h3{line-height:1.35;margin:0 0 .4rem}
+h2{font-size:clamp(1.45rem,5vw,1.9rem);color:var(--brand)}
+h3{font-size:1.18rem}
+p{margin:.3rem 0 .8rem}
+ul,ol{padding-left:1.25rem;margin:.3rem 0 .8rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1040px,100% - 28px);margin-inline:auto}
+.top{position:sticky;top:0;z-index:30;background:var(--brand);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:58px}
+.logo{font-weight:700;font-size:1.08rem;color:#fff;text-decoration:none;margin-right:auto;line-height:1.25}
+.lang{display:flex;background:rgba(255,255,255,.16);border-radius:999px;padding:3px;flex:none}
+.lang button{background:none;border:0;color:#fff;padding:2px 12px;border-radius:999px;min-height:34px;font-size:.95rem}
+.lang button[aria-pressed=true]{background:#fff;color:var(--brand)}
+nav.tabs{display:flex;gap:2px;list-style:none}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-size:.9rem;line-height:1.2;text-align:center}
+nav.tabs b{font-size:1.25rem;line-height:1.2}
+@media (max-width:759px){
+ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:4px 2px calc(4px + env(safe-area-inset-bottom))}
+ nav.tabs a{flex:1;min-width:0;color:var(--muted);padding:4px 1px;border-radius:12px;font-size:.78rem}
+ nav.tabs a[aria-current=page]{color:var(--brand2);background:var(--soft)}
+ body{padding-bottom:78px}
+}
+@media (min-width:760px){
+ nav.tabs a{flex-direction:row;gap:6px;color:#dfe2ff;padding:6px 11px;border-radius:999px}
+ nav.tabs b{font-size:1rem}
+ nav.tabs a[aria-current=page]{background:#fff;color:var(--brand)}
+ .logo span{max-width:170px;display:inline-block}
+}
+@media (min-width:1080px){.logo span{max-width:none;white-space:nowrap}}
+main{padding:18px 0 30px;min-height:70vh}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2) 60%,#7c3aed);color:#fff;border-radius:24px;padding:28px 22px;margin-bottom:18px}
+.hero h1{font-size:clamp(1.7rem,7vw,2.7rem)}
+.hero p{max-width:620px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button,.btn{font:inherit;font-weight:700;cursor:pointer;background:var(--brand2);color:#fff;border:2px solid var(--brand2);border-radius:14px;padding:7px 20px;min-height:48px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.gold,button.gold{background:var(--accent);border-color:var(--accent);color:#2b1c00}
+button.ghost,.btn.ghost{background:#fff;color:var(--brand2)}
+button.danger{background:#fff;color:var(--bad);border-color:var(--bad)}
+.hero .btn.ghost,.hero button.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin:10px 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 6px 20px rgba(31,42,107,.07);margin-bottom:14px;min-width:0}
+.grid>.card{margin:0}
+.card>:last-child{margin-bottom:0}
+a.tile{display:block;text-decoration:none;color:var(--text);font-weight:400}
+a.tile strong{display:block;font-size:1.15rem;color:var(--brand)}
+a.tile i{font-style:normal;font-size:2rem}
+a.tile:hover{border-color:var(--brand2);transform:translateY(-2px)}
+.label,.src{color:var(--muted);font-size:.93rem}
+.badge{display:inline-block;border-radius:999px;padding:0 12px;font-size:.88rem;font-weight:700;background:var(--good-bg);color:var(--good);margin:2px 4px 2px 0}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.badge.info{background:var(--soft);color:var(--brand)}
+.note{border-left:5px solid var(--accent);background:var(--warn-bg);color:#4b3000;padding:12px 15px;border-radius:12px;margin:12px 0}
+.note.blue{border-color:var(--brand2);background:var(--soft);color:var(--brand)}
+.bar{height:12px;background:var(--soft);border-radius:999px;overflow:hidden;margin:6px 0 10px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),#22c55e);transition:width .4s}
+.stats{display:flex;gap:10px;margin-bottom:14px}
+.stats>div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;text-align:center;min-width:0}
+.stats strong{display:block;font-size:1.5rem;color:var(--brand2);line-height:1.25}
+.next{border:2px solid var(--brand2);background:linear-gradient(180deg,#fff,var(--soft))}
+ol.road{list-style:none;padding:0;margin:0}
+ol.road li{position:relative;padding:0 0 18px 54px}
+ol.road li::before{content:"";position:absolute;left:19px;top:40px;bottom:2px;width:3px;background:var(--line)}
+ol.road li:last-child::before{display:none}
+ol.road .dot{position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid var(--line);font-weight:700}
+ol.road li.done .dot{background:#16a34a;border-color:#16a34a;color:#fff}
+ol.road li.done::before{background:#16a34a}
+ol.road li.now .dot{border-color:var(--accent);background:var(--accent);color:#2b1c00;box-shadow:0 0 0 6px rgba(245,158,11,.22)}
+ol.road li.skip{opacity:.6}
+ol.road .card{margin:0;padding:12px 15px}
+.subtabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px}
+.subtabs button{white-space:nowrap;background:#fff;color:var(--brand);border-color:var(--line);flex:none}
+.subtabs button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+fieldset{border:1px solid var(--line);border-radius:18px;padding:12px 16px;margin:0 0 14px;background:var(--card);min-width:0}
+legend{font-weight:700;padding:0 8px;color:var(--brand)}
+.field{display:flex;flex-direction:column;gap:3px;margin-bottom:11px;min-width:0}
+input[type=text],input[type=date],select{font:inherit;color:inherit;background:#fbfbff;border:1px solid #a9adc9;border-radius:12px;padding:6px 10px;width:100%;min-width:0;min-height:48px}
+.cols{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.cols label{display:flex;gap:9px;align-items:center;cursor:pointer;border:1px solid var(--line);border-radius:12px;padding:6px 10px;min-height:46px;line-height:1.3}
+.cols label:has(input:checked){background:var(--soft);border-color:var(--brand2)}
+.cols input{width:20px;height:20px;flex:none;accent-color:var(--brand2);margin:0}
+label.check{display:flex;gap:12px;align-items:flex-start;padding:9px 2px;border-bottom:1px solid var(--soft);cursor:pointer}
+label.check input{width:22px;height:22px;margin:3px 0 0;accent-color:var(--brand2);flex:none}
+label.check input:checked+span{color:var(--muted);text-decoration:line-through}
+.opt{display:flex;justify-content:flex-start;width:100%;text-align:left;background:#fff;color:var(--text);border-color:var(--line);font-weight:400;margin-bottom:8px}
+.opt.pick{border-color:var(--brand2);background:var(--soft)}
+.opt.right{background:var(--good-bg);border-color:var(--good)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.q>p.qt{font-weight:700}
+#timer{position:sticky;top:64px;background:var(--brand);color:#fff;padding:6px 14px;border-radius:12px;font-weight:700;z-index:5}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);font-size:.96rem;margin-bottom:12px}
+th,td{border:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 16px;margin-bottom:9px}
+summary{cursor:pointer;font-weight:700}
+.paper{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--soft);padding:9px 0}
+.paper .btn{min-height:42px;padding:3px 14px;font-size:.95rem}
+#dlList li{margin-bottom:8px}
+.arow{display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid var(--soft);flex-wrap:wrap}
+.arow>b{width:2.6em;flex:none}
+.arow button{min-width:46px;min-height:44px;padding:2px 8px;background:#fff;color:var(--text);border-color:var(--line)}
+.arow button[aria-pressed=true]{background:var(--brand2);border-color:var(--brand2);color:#fff}
+.arow.right button[aria-pressed=true]{background:#146c43;border-color:#146c43}
+.arow.wrong button[aria-pressed=true]{background:#a61b1b;border-color:#a61b1b}
+.arow button.key{border-color:#146c43;border-width:3px}
+.arow small{font-weight:700}
+.sticky{position:sticky;top:64px;z-index:5;background:var(--brand);color:#fff;padding:6px 14px;border-radius:12px;font-weight:700}
+footer{background:#14173a;color:#d9dcf5;padding:22px 0;font-size:.95rem}
+@media (max-width:720px){
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;border:0}
+ table.stack{background:none}
+ table.stack thead{display:none}
+ table.stack tr{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;padding:6px 4px}
+ table.stack td{padding:5px 12px}
+ table.stack td::before{content:attr(data-label);display:block;font-size:.83rem;color:var(--muted);font-weight:700}
+}
+html.js [data-view]{animation:up .3s ease both}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.top,nav,button{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="logo" href="#home">🎓 <span class="mr">शिक्षक भरती मार्गदर्शक</span><span class="en">Teacher Recruitment Guide</span></a>
+ <nav class="tabs" aria-label="Main">
+  <a href="#home"><b aria-hidden="true">🏠</b><span class="mr">मुख्य</span><span class="en">Home</span></a>
+  <a href="#road"><b aria-hidden="true">🧭</b><span class="mr">रोड मॅप</span><span class="en">Road map</span></a>
+  <a href="#practice"><b aria-hidden="true">✍️</b><span class="mr">सराव</span><span class="en">Practice</span></a>
+  <a href="#papers"><b aria-hidden="true">📄</b><span class="mr">प्रश्नपत्रिका</span><span class="en">Papers</span></a>
+  <a href="#guide"><b aria-hidden="true">📝</b><span class="mr">अर्ज</span><span class="en">Apply</span></a>
+  <a href="#more"><b aria-hidden="true">ℹ️</b><span class="mr">माहिती</span><span class="en">Info</span></a>
+ </nav>
+ <div class="lang" role="group" aria-label="भाषा / Language"><button type="button" data-lang="mr">मराठी</button><button type="button" data-lang="en">EN</button></div>
+</div></header>
+
+<main class="wrap">
+<noscript><div class="note">सराव, रोड मॅप आणि भाषा बदलण्यासाठी JavaScript आवश्यक आहे. / JavaScript is needed for practice, the road map and the language switch.</div></noscript>
+
+<!-- HOME -->
+<section data-view="home">
+ <div class="hero">
+  <h1><span class="mr">शिक्षक व्हायचंय? इथून सुरुवात करा.</span><span class="en">Want to be a teacher? Start here.</span></h1>
+  <p><span class="mr">दोन मिनिटांत तुमचा स्वतःचा रोड मॅप: आज काय करायचे, पुढे काय, आणि किती झाले.</span><span class="en">Get your own road map in two minutes: what to do today, what comes next, and how far you have come.</span></p>
+  <div class="row"><a class="btn gold" id="cta" href="#check"><span class="mr">माझा रोड मॅप बनवा →</span><span class="en">Make my road map →</span></a><a class="btn ghost" href="#practice"><span class="mr">आजचे ५ प्रश्न</span><span class="en">Today's 5 questions</span></a></div>
+ </div>
+ <div class="stats">
+  <div><strong id="stStreak">0</strong><span class="mr">सलग दिवस 🔥</span><span class="en">Day streak 🔥</span></div>
+  <div><strong id="stSolved">0</strong><span class="mr">सोडवलेले प्रश्न</span><span class="en">Questions solved</span></div>
+  <div><strong id="stRoad">0%</strong><span class="mr">रोड मॅप</span><span class="en">Road map</span></div>
+ </div>
+ <div class="grid">
+  <a class="card tile" href="#road"><i aria-hidden="true">🧭</i><strong><span class="mr">माझा रोड मॅप</span><span class="en">My road map</span></strong><span class="mr">पात्रता → TET → TAIT → PAVITRA → नियुक्ती</span><span class="en">Qualification → TET → TAIT → PAVITRA → appointment</span></a>
+  <a class="card tile" href="#practice"><i aria-hidden="true">✍️</i><strong><span class="mr">सराव व मॉक टेस्ट</span><span class="en">Practice and mock tests</span></strong><span class="mr">रोज थोडे, मराठी व इंग्रजीत</span><span class="en">A little every day, in Marathi and English</span></a>
+  <a class="card tile" href="#papers"><i aria-hidden="true">📄</i><strong><span class="mr">जुन्या TET प्रश्नपत्रिका</span><span class="en">Past TET papers</span></strong><span class="mr">२०२५, २०२४, २०२१ — अधिकृत</span><span class="en">2025, 2024, 2021 — official</span></a>
+  <a class="card tile" href="#guide"><i aria-hidden="true">📝</i><strong><span class="mr">अर्ज व कागदपत्रे</span><span class="en">Applying and documents</span></strong><span class="mr">पायऱ्या, तारखा, अधिकृत दुवे</span><span class="en">Steps, dates, official links</span></a>
+ </div>
+ <div class="card">
+  <h3><span class="mr">📣 मित्रांनाही सांगा</span><span class="en">📣 Tell your friends</span></h3>
+  <p><span class="mr">तयारी करणाऱ्या कोणाला उपयोग होईल? फक्त वेबसाईटचा पत्ता पाठवला जातो, तुमची माहिती नाही.</span><span class="en">Know someone preparing? Only the website address is shared, never your answers.</span></p>
+  <div class="row"><a class="btn" id="shareWa" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" class="ghost" id="shareCopy"><span class="mr">लिंक कॉपी करा</span><span class="en">Copy link</span></button></div>
+  <p id="shareMsg" class="label" role="status"></p>
+ </div>
+ <div class="card">
+  <h3><span class="mr">सध्याची स्थिती (२७ डिसेंबर २०२६)</span><span class="en">Current status (27 December 2026)</span></h3>
+  <ul>
+   <li><span class="mr"><strong>MAHA TET २०२६:</strong> २८ जूनची परीक्षा पुढे ढकलली. नवीन अधिकृत तारीख आम्हाला आढळली नाही.</span><span class="en"><strong>MAHA TET 2026:</strong> the 28 June exam was postponed. We found no new official date.</span> <a href="references/09-TET-2026-postponement.pdf" target="_blank" rel="noopener noreferrer"><span class="mr">प्रकटन</span><span class="en">Notice</span></a></li>
+   <li><span class="mr"><strong>TAIT:</strong> आम्हाला आढळलेली शेवटची अधिसूचना २०२५ ची आहे.</span><span class="en"><strong>TAIT:</strong> the latest notification we found is the 2025 one.</span></li>
+  </ul>
+  <p class="label"><a href="https://mahatet.in/" target="_blank" rel="noopener noreferrer">mahatet.in</a> · <a href="https://mscepune.in/Recrutiment.aspx" target="_blank" rel="noopener noreferrer">mscepune.in</a></p>
+ </div>
+ <div class="note"><span class="mr">ही सरकारी वेबसाईट नाही आणि कोणालाही "पात्र" घोषित करत नाही. अंतिम निर्णय चालू जाहिरात व शासन निर्णयानुसारच.</span><span class="en">This is not a government website and it never declares anyone eligible. The current advertisement and government resolutions decide.</span></div>
+</section>
+
+<!-- CHECK -->
+<section data-view="check">
+ <h2><span class="mr">तुमच्याबद्दल थोडेसे</span><span class="en">A little about you</span></h2>
+ <p class="label"><span class="mr">फक्त या ब्राउझरमध्ये राहते. नाव, आधार, जात, जन्मतारीख, पासवर्ड विचारत नाही.</span><span class="en">Stays in this browser only. We do not ask for name, Aadhaar, caste, date of birth or passwords.</span></p>
+ <div class="bar"><i id="stepBar"></i></div>
+ <p class="label" id="stepLabel"></p>
+ <form id="form" autocomplete="off">
+  <fieldset data-step="1"><legend><span class="mr">१२ वी आणि अध्यापक पदविका</span><span class="en">HSC and teacher diploma</span></legend>
+   <label class="field"><span class="mr">१२ वी (HSC) चे गुण</span><span class="en">HSC (Std 12) marks</span><select name="hsc"><option value="" data-mr="निवडा" data-en="Choose"></option><option value="50" data-mr="५०% किंवा अधिक" data-en="50% or more"></option><option value="45" data-mr="४५% ते ४९.९९%" data-en="45% to 49.99%"></option><option value="0" data-mr="४५% पेक्षा कमी / १२ वी नाही" data-en="Below 45% / not passed"></option></select></label>
+   <label class="field">D.Ed. / D.T.Ed. / D.El.Ed.<select name="ded"><option value="no" data-mr="नाही" data-en="No"></option><option value="yes" data-mr="पूर्ण" data-en="Completed"></option><option value="doing" data-mr="शिकत आहे" data-en="Studying"></option></select></label>
+   <label class="field"><span class="mr">४ वर्षांचे B.El.Ed. / B.A.Ed. / B.Sc.Ed.</span><span class="en">4-year B.El.Ed. / B.A.Ed. / B.Sc.Ed.</span><select name="integ"><option value="no" data-mr="नाही" data-en="No"></option><option value="bel" data-mr="B.El.Ed. पूर्ण" data-en="B.El.Ed. completed"></option><option value="baed" data-mr="B.A.Ed./B.Sc.Ed. पूर्ण" data-en="B.A.Ed./B.Sc.Ed. completed"></option></select></label>
+  </fieldset>
+  <fieldset data-step="2"><legend><span class="mr">पदवी आणि पुढे</span><span class="en">Degree and above</span></legend>
+   <div class="grid">
+    <label class="field"><span class="mr">पदवीचे गुण</span><span class="en">Degree marks</span><select name="ug"><option value="none" data-mr="पदवी नाही" data-en="No degree"></option><option value="50" data-mr="५०% किंवा अधिक" data-en="50% or more"></option><option value="45" data-mr="४५% ते ४९.९९%" data-en="45% to 49.99%"></option><option value="0" data-mr="४५% पेक्षा कमी" data-en="Below 45%"></option></select></label>
+    <label class="field">B.Ed.<select name="bed"><option value="no" data-mr="नाही" data-en="No"></option><option value="yes" data-mr="पूर्ण" data-en="Completed"></option><option value="doing" data-mr="शिकत आहे" data-en="Studying"></option></select></label>
+    <label class="field">B.P.Ed. / M.P.Ed.<select name="pe"><option value="no" data-mr="नाही" data-en="No"></option><option value="bped" data-mr="B.P.Ed." data-en="B.P.Ed."></option><option value="mped" data-mr="M.P.Ed." data-en="M.P.Ed."></option></select></label>
+   </div>
+   <p><strong><span class="mr">पदवीचे विषय (मुख्य / अंतिम वर्षाचे)</span><span class="en">Degree subjects (main / final year)</span></strong></p><div class="cols" id="ugBox"></div>
+   <p></p>
+   <label class="field"><span class="mr">पदव्युत्तर (PG) गुण</span><span class="en">Postgraduate (PG) marks</span><select name="pg"><option value="none" data-mr="PG नाही" data-en="No PG"></option><option value="50" data-mr="५०% / समतुल्य CGPA किंवा अधिक" data-en="50% / equivalent CGPA or more"></option><option value="0" data-mr="५०% पेक्षा कमी" data-en="Below 50%"></option></select></label>
+   <details id="pgWrap"><summary><span class="mr">PG विषय निवडा</span><span class="en">Choose PG subjects</span></summary><div class="cols" id="pgBox"></div></details>
+  </fieldset>
+  <fieldset data-step="3"><legend><span class="mr">परीक्षा आणि अभ्यास</span><span class="en">Exams and study</span></legend>
+   <div class="grid">
+    <label class="field">TET / CTET Paper I (1–5)<select name="t1"><option value="no" data-mr="उत्तीर्ण नाही" data-en="Not passed"></option><option value="yes" data-mr="उत्तीर्ण" data-en="Passed"></option></select></label>
+    <label class="field">TET / CTET Paper II (6–8)<select name="t2"><option value="no" data-mr="उत्तीर्ण नाही" data-en="Not passed"></option><option value="ms" data-mr="गणित-विज्ञान गटात उत्तीर्ण" data-en="Passed: Maths–Science"></option><option value="ss" data-mr="सामाजिक शास्त्र गटात उत्तीर्ण" data-en="Passed: Social Science"></option></select></label>
+    <label class="field">TAIT<select name="tait"><option value="no" data-mr="दिली नाही" data-en="Not taken"></option><option value="yes" data-mr="दिली आहे" data-en="Taken"></option></select></label>
+    <label class="field"><span class="mr">शिक्षणाचे माध्यम</span><span class="en">Medium of schooling</span><select name="medium"><option value="मराठी" data-mr="मराठी" data-en="Marathi"></option><option value="इंग्रजी" data-mr="इंग्रजी" data-en="English"></option><option value="उर्दू" data-mr="उर्दू" data-en="Urdu"></option><option value="इतर" data-mr="इतर" data-en="Other"></option></select></label>
+    <label class="field"><span class="mr">पसंतीचा जिल्हा</span><span class="en">Preferred district</span><select name="district" id="district"></select></label>
+    <label class="field"><span class="mr">रोज अभ्यासाचे तास</span><span class="en">Study hours a day</span><select name="hours"><option value="1" data-mr="१" data-en="1"></option><option value="2" data-mr="२" data-en="2" selected></option><option value="3" data-mr="३" data-en="3"></option><option value="4" data-mr="४ किंवा अधिक" data-en="4 or more"></option></select></label>
+   </div>
+  </fieldset>
+  <p id="formMsg" role="alert" style="color:var(--bad)"></p>
+  <div class="row"><button type="button" class="ghost" id="back"><span class="mr">← मागे</span><span class="en">← Back</span></button><button type="button" id="fwd"><span class="mr">पुढे →</span><span class="en">Next →</span></button><button type="submit" id="done" class="gold"><span class="mr">माझा रोड मॅप दाखवा 🎉</span><span class="en">Show my road map 🎉</span></button></div>
+ </form>
+</section>
+
+<!-- ROAD -->
+<section data-view="road">
+ <h2><span class="mr">🧭 तुमचा रोड मॅप</span><span class="en">🧭 Your road map</span></h2>
+ <div id="roadBody"></div>
+ <h3><span class="mr">तुमच्यासाठी तपासण्यासारखी पदे</span><span class="en">Posts worth checking for you</span></h3>
+ <div id="resultBody"></div>
+</section>
+
+<!-- PRACTICE -->
+<section data-view="practice">
+ <h2><span class="mr">✍️ सराव</span><span class="en">✍️ Practice</span></h2>
+ <div class="subtabs">
+  <button type="button" data-tab="daily"><span class="mr">आजचे ५</span><span class="en">Daily 5</span></button>
+  <button type="button" data-tab="topics"><span class="mr">विषयानुसार</span><span class="en">By topic</span></button>
+  <button type="button" data-tab="mock"><span class="mr">मॉक टेस्ट</span><span class="en">Mock test</span></button>
+  <button type="button" data-tab="notes"><span class="mr">टिपणे</span><span class="en">Notes</span></button>
+  <button type="button" data-tab="plan"><span class="mr">८ आठवडे योजना</span><span class="en">8-week plan</span></button>
+ </div>
+ <div data-panel="daily"><p id="dailyStat" class="label"></p><div id="dailyBox"></div><h3><span class="mr">बॅज</span><span class="en">Badges</span></h3><div class="card" id="badges"></div></div>
+ <div data-panel="topics"><label class="field"><span class="mr">विषय</span><span class="en">Topic</span><select id="topicSel"></select></label><p id="topicStat" class="label"></p><div id="qBox"></div></div>
+ <div data-panel="mock">
+  <p><span class="mr">छोटा वेळबद्ध सराव; प्रत्यक्ष प्रश्नपत्रिका नाही. नकारात्मक गुण नाहीत.</span><span class="en">A short timed practice, not a real paper. No negative marking.</span></p>
+  <div class="row"><button type="button" data-mock="tait">TAIT</button><button type="button" data-mock="p1">TET Paper I</button><button type="button" data-mock="p2ms"><span class="mr">TET II गणित-विज्ञान</span><span class="en">TET II Maths–Science</span></button><button type="button" data-mock="p2ss"><span class="mr">TET II सामाजिक शास्त्र</span><span class="en">TET II Social Science</span></button></div>
+  <div id="mockBox"></div>
+  <h3><span class="mr">मागील निकाल</span><span class="en">Past results</span></h3><ul id="mockHist"></ul>
+ </div>
+ <div data-panel="notes"><p><span class="mr">उजळणीसाठी छोटी टिपणे. पूर्ण अभ्यासासाठी पाठ्यपुस्तके वापरा:</span><span class="en">Short revision notes. Study from the textbooks:</span> <a href="https://books.ebalbharati.in/" target="_blank" rel="noopener noreferrer">Balbharati</a></p><div id="notesBody"></div></div>
+ <div data-panel="plan"><p id="planIntro"></p><div class="bar"><i id="planBar"></i></div><p id="planStat" class="label"></p><div id="planBody"></div></div>
+</section>
+
+<!-- PAPERS -->
+<section data-view="papers">
+ <h2><span class="mr">📄 जुन्या MAHA TET प्रश्नपत्रिका</span><span class="en">📄 Past MAHA TET papers</span></h2>
+ <p><span class="mr">अधिकृत mahatet.in वरील प्रती. सरावासाठी: २ तास ३० मिनिटे लावा, सोडवा, मग उत्तरसूचीतील तुमच्या संच कोडनुसार (A–D) तपासा. फाईल्स मोठ्या आहेत, शक्यतो Wi-Fi वापरा.</span><span class="en">Copies from the official mahatet.in. To practise: set 2 hours 30 minutes, solve, then check the answer key under your set code (A–D). The files are large, so use Wi-Fi if you can.</span></p>
+ <div id="papersBody"></div>
+ <div class="note blue"><span class="mr">TAIT ही ऑनलाइन परीक्षा आहे; तिच्या अधिकृत प्रश्नपत्रिका आम्हाला आढळल्या नाहीत. इतर माध्यमांच्या TET प्रती येथे:</span><span class="en">TAIT is an online test; we found no official TAIT question papers. TET papers in other languages are here:</span> <a href="https://mahatet.in/Notices/QuestionPaper/ShowPreviousQuestionPapers" target="_blank" rel="noopener noreferrer">mahatet.in</a></div>
+</section>
+
+<!-- ANSWER SHEET -->
+<section data-view="sheet">
+ <p><a href="#papers"><span class="mr">← प्रश्नपत्रिका</span><span class="en">← Papers</span></a></p>
+ <h2><span class="mr">🖊️ उत्तरपत्रिका</span><span class="en">🖊️ Answer sheet</span></h2>
+ <div id="sheetBody"></div>
+</section>
+
+<!-- GUIDE -->
+<section data-view="guide">
+ <h2><span class="mr">📝 परीक्षा आणि अर्ज</span><span class="en">📝 Exams and applying</span></h2>
+ <div class="grid">
+  <div class="card"><h3>MAHA TET (1–8)</h3>
+   <ul class="mr"><li><strong>Paper I:</strong> १५० गुण, २ तास ३० मिनिटे — बालमानसशास्त्र, भाषा-१, भाषा-२, गणित, परिसर अभ्यास (प्रत्येकी ३०).</li><li><strong>Paper II:</strong> बालमानसशास्त्र ३०, भाषा ३० + ३०, गणित-विज्ञान किंवा सामाजिक शास्त्र ६०.</li><li>उत्तीर्ण ६०% (आरक्षित ५५%) — २०१३ चा निर्णय.</li></ul>
+   <ul class="en"><li><strong>Paper I:</strong> 150 marks, 2 h 30 min — child psychology, language 1, language 2, maths, environmental studies (30 each).</li><li><strong>Paper II:</strong> child psychology 30, languages 30 + 30, Maths–Science or Social Science 60.</li><li>Pass mark 60% (55% reserved) — 2013 resolution.</li></ul>
+   <p class="src"><a href="references/11-TET-syllabus.pdf#page=3" target="_blank" rel="noopener noreferrer"><span class="mr">अभ्यासक्रम पृ. ३, ५</span><span class="en">Syllabus p. 3, 5</span></a> · <a href="references/05-GR-TET-2013-08-23.pdf#page=3" target="_blank" rel="noopener noreferrer">GR 2013 p. 3</a></p></div>
+  <div class="card"><h3>TAIT</h3>
+   <ul class="mr"><li>२०० प्रश्न, २०० गुण, १२० मिनिटे.</li><li>अभियोग्यता १२०: गणित, वेग-अचूकता, इंग्रजी व मराठी, अवकाशीय क्षमता, कल, व्यक्तिमत्त्व.</li><li>बुद्धिमत्ता ८०: आकलन, वर्गीकरण, समसंबंध, मालिका, तर्क, कूट प्रश्न, सांकेतिक भाषा.</li></ul>
+   <ul class="en"><li>200 questions, 200 marks, 120 minutes.</li><li>Aptitude 120: maths, speed and accuracy, English and Marathi, spatial ability, interest, personality.</li><li>Intelligence 80: comprehension, classification, analogy, series, reasoning, puzzles, coding.</li></ul>
+   <p class="src"><a href="references/06-TAIT-2025-notification.pdf#page=2" target="_blank" rel="noopener noreferrer"><span class="mr">TAIT २०२५ अधिसूचना पृ. २</span><span class="en">TAIT 2025 notification p. 2</span></a></p></div>
+ </div>
+ <h3><span class="mr">अर्जाच्या पायऱ्या</span><span class="en">How to apply</span></h3>
+ <div class="card">
+  <ol class="mr"><li>चालू जाहिरात व GR पाहून पात्रता तपासा.</li><li>इ. १–८ साठी TET: <a href="https://mahatet.in/" target="_blank" rel="noopener noreferrer">mahatet.in</a> वर अर्ज (२०२६ मध्ये इंग्रजीत).</li><li>TAIT: अधिसूचना आल्यावर <a href="https://mscepune.in/Recrutiment.aspx" target="_blank" rel="noopener noreferrer">mscepune.in</a>.</li><li><a href="https://mahateacherrecruitment.org.in/" target="_blank" rel="noopener noreferrer">PAVITRA</a> वर नोंदणी, स्व-प्रमाणपत्र आणि पसंतीक्रम.</li><li>निवडीनंतर मूळ कागदपत्र पडताळणी.</li></ol>
+  <ol class="en"><li>Check your eligibility against the current advertisement and resolutions.</li><li>TET for classes 1–8: apply on <a href="https://mahatet.in/" target="_blank" rel="noopener noreferrer">mahatet.in</a> (in English in 2026).</li><li>TAIT: watch <a href="https://mscepune.in/Recrutiment.aspx" target="_blank" rel="noopener noreferrer">mscepune.in</a> for the notification.</li><li>Register on <a href="https://mahateacherrecruitment.org.in/" target="_blank" rel="noopener noreferrer">PAVITRA</a>, self-certify and give preferences.</li><li>After selection, original documents are verified.</li></ol>
+ </div>
+ <div class="note"><span class="mr"><strong>या वेबसाईटवरून अर्ज किंवा शुल्क भरता येत नाही.</strong> OTP, पासवर्ड किंवा "नोकरी लावून देतो" म्हणून पैसे कोणालाही देऊ नका.</span><span class="en"><strong>You cannot apply or pay through this website.</strong> Never give anyone an OTP, password, or money for "arranging a job".</span></div>
+ <div class="note blue"><span class="mr">एका खाजगी जाहिरातीनुसार नवनियुक्त जिल्हा परिषद शिक्षकांना जिल्हा बदलीचा हक्क नाही (२१-६-२०२३ GR). पसंतीक्रम देण्यापूर्वी तपासा.</span><span class="en">A private institution's advertisement says newly appointed Zilla Parishad teachers have no right to district transfer (GR of 21-6-2023). Check before giving preferences.</span> <a href="references/14-Rayat-advertisement.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3</a></div>
+ <h3><span class="mr">कागदपत्रांची यादी</span><span class="en">Document checklist</span></h3>
+ <div class="bar"><i id="docBar"></i></div><p id="docStat" class="label"></p>
+ <div class="card" id="docList"></div>
+ <h3><span class="mr">महत्त्वाच्या तारखा</span><span class="en">Important dates</span></h3>
+ <div class="card">
+  <div class="grid"><label class="field"><span class="mr">कशाची तारीख?</span><span class="en">What is the date for?</span><input type="text" id="dlName" maxlength="80"></label><label class="field"><span class="mr">तारीख</span><span class="en">Date</span><input type="date" id="dlDate"></label></div>
+  <button type="button" id="dlAdd"><span class="mr">जोडा</span><span class="en">Add</span></button> <span id="dlMsg" role="status"></span>
+  <ul id="dlList"></ul>
+  <p class="label"><span class="mr">कॅलेंडर फाईल फोनमध्ये उघडल्यास आठवण मिळते. वेबसाईट स्वतः सूचना पाठवत नाही.</span><span class="en">Open the calendar file on your phone to get a reminder. The website itself sends no notifications.</span></p>
+ </div>
+</section>
+
+<!-- MORE -->
+<section data-view="more">
+ <h2><span class="mr">ℹ️ प्रश्न आणि पुरावे</span><span class="en">ℹ️ Questions and sources</span></h2>
+ <details><summary><span class="mr">"तपासण्यासारखा पर्याय" म्हणजे मी पात्र आहे का?</span><span class="en">Does "worth checking" mean I am eligible?</span></summary><p><span class="mr">नाही. तुमची माहिती २०१९ च्या अर्हता तक्त्याशी जुळते एवढेच. अंतिम निर्णय जाहिरात व नंतरच्या GR वर अवलंबून.</span><span class="en">No. It only means your answers match the 2019 qualification tables. The advertisement and later resolutions decide.</span></p></details>
+ <details><summary><span class="mr">B.Ed. वर इ. १–५ शिकवता येते का?</span><span class="en">Can B.Ed. holders teach classes 1–5?</span></summary><p><span class="mr">२०१९ च्या तक्त्यात B.Ed. आहे, पण सर्वोच्च न्यायालयाने ११-८-२०२३ रोजी प्राथमिक पदांसाठी B.Ed. ग्राह्य धरणारी NCTE अधिसूचना रद्द केली.</span><span class="en">The 2019 table lists B.Ed., but on 11-8-2023 the Supreme Court quashed the NCTE notification that allowed B.Ed. for primary posts.</span></p></details>
+ <details><summary><span class="mr">माझी माहिती कुठे साठवली जाते?</span><span class="en">Where is my information stored?</span></summary><p><span class="mr">फक्त या ब्राउझरमध्ये.</span><span class="en">Only in this browser.</span></p></details>
+ <h3><span class="mr">पुरावे / संदर्भ (PDF पृष्ठ क्रमांक)</span><span class="en">Sources (PDF page numbers)</span></h3>
+ <table class="stack"><tbody id="refBody"></tbody></table>
+ <div class="note"><span class="mr">१३-१०-२०२३ चा मूळ GR आणि २०२६ मधील संभाव्य सुधारणा तपासलेल्या नाहीत. टिपणे व सराव प्रश्न शिक्षण-तज्ज्ञाकडून तपासलेले नाहीत.</span><span class="en">The 13-10-2023 resolution itself and any 2026 amendments have not been checked. The notes and practice questions have not been reviewed by a teacher.</span></div>
+ <p><button type="button" class="danger" id="clearAll"><span class="mr">माझी साठवलेली सर्व माहिती पुसा</span><span class="en">Delete all my saved data</span></button></p>
+</section>
+</main>
+
+<footer><div class="wrap"><span class="mr">अनधिकृत, मोफत मार्गदर्शक वेबसाईट. माहिती २७ डिसेंबर २०२६ पर्यंत. चूक आढळल्यास अधिकृत स्रोत ग्राह्य धरा.</span><span class="en">An unofficial, free guide. Information as of 27 December 2026. If anything differs, the official source is right.</span> Font: Mukta (<a href="fonts/OFL.txt" style="color:#fff">OFL</a>)</div></footer>
+
+<script src="questions.js"></script>
+<script src="keys.js"></script>
+<script>
+(function(){
+"use strict";
+var KEY="shikshakMarg.v1";
+var $=function(id){return document.getElementById(id)};
+var all=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function mr(n){return String(n).replace(/\d/g,function(d){return "०१२३४५६७८९"[d]})}
+function el(tag,content,cls){var e=document.createElement(tag);if(content!=null)add(e,content);if(cls)e.className=cls;return e}
+function add(e,c){if(Array.isArray(c))e.appendChild(L(c[0],c[1]));else if(typeof c==="object")e.appendChild(c);else e.appendChild(document.createTextNode(c))}
+/* दोन भाषा: दोन्ही मजकूर पानावर, CSS एक लपवते */
+function L(m,e){var f=document.createDocumentFragment(),a=document.createElement("span"),b=document.createElement("span");a.className="mr";a.textContent=m;b.className="en";b.textContent=e===0||e==null?m:e;f.appendChild(a);f.appendChild(b);return f}
+function N(x){return L(mr(x),String(x))}
+function T2(m,e){return S.lang==="en"?e:m}
+function link(text,href,cls){var a=el("a",text,cls);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
+function btn(text,cls,fn){var b=el("button",text,cls);b.type="button";b.addEventListener("click",fn);return b}
+function blank(){return{lang:"mr",profile:null,plan:{},docs:{},stats:{},mocks:[],dl:[],daily:{},road:{},sheets:{},dailyRun:{},mockRun:{}}}
+function isObj(v){return !!v&&typeof v==="object"&&!Array.isArray(v)}
+function load(){
+ var b=blank(),o=null;try{o=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+ if(!isObj(o))return b;
+ ["plan","docs","stats","daily","road","sheets","dailyRun","mockRun"].forEach(function(k){if(isObj(o[k]))b[k]=o[k]});
+ if(o.lang==="en")b.lang="en";
+ if(Array.isArray(o.mocks))b.mocks=o.mocks.filter(isObj);
+ if(Array.isArray(o.dl))b.dl=o.dl.filter(function(x){return isObj(x)&&typeof x.name==="string"&&/^\d{4}-\d\d-\d\d$/.test(x.date)});
+ if(isObj(o.profile)&&Array.isArray(o.profile.ugs)&&Array.isArray(o.profile.pgs))b.profile=o.profile;
+ return b;
+}
+var S=load();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+/* ---------- विषय: [key, मराठी, English] ---------- */
+function list(s){return s.split("|").map(function(x){return x.split(":")})}
+var UG=list("mr:मराठी:Marathi|en:इंग्रजी:English|hi:हिंदी:Hindi|ur:उर्दू:Urdu|sa:संस्कृत:Sanskrit|ol:कन्नड/सिंधी/तेलुगू/गुजराती/तमिळ/इ.:Kannada/Sindhi/Telugu/Gujarati/Tamil etc.|fa:पर्शियन:Persian|ar:अरबी:Arabic|fl:पाली/अर्धमागधी/जर्मन/फ्रेंच/इ.:Pali/Ardhamagadhi/German/French etc.|math:गणित:Mathematics|stat:संख्याशास्त्र:Statistics|elec:इलेक्ट्रॉनिक्स:Electronics|cs:कॉम्प्युटर सायन्स / IT:Computer Science / IT|phy:भौतिकशास्त्र:Physics|che:रसायनशास्त्र:Chemistry|bot:वनस्पतीशास्त्र:Botany|zoo:प्राणीशास्त्र:Zoology|life:जीवशास्त्र:Life Sciences|env:पर्यावरणशास्त्र:Environmental Science|micro:सूक्ष्मजीवशास्त्र:Microbiology|biotech:जैवतंत्रज्ञान:Biotechnology|biochem:जैवरसायनशास्त्र:Biochemistry|agri:कृषी:Agriculture|hist:इतिहास:History|geo:भूगोल:Geography|eco:अर्थशास्त्र:Economics|pol:राज्यशास्त्र:Political Science|soc:समाजशास्त्र:Sociology|pubad:लोकप्रशासन:Public Administration|def:संरक्षणशास्त्र:Defence Studies");
+var PG=list("lang:भाषा (मराठी, इंग्रजी, हिंदी इ.):A language (Marathi, English, Hindi etc.)|fa:पर्शियन:Persian|ar:अरबी:Arabic|mhp:महाराष्ट्री प्राकृत:Maharashtri Prakrit|math:गणित:Mathematics|stat:संख्याशास्त्र:Statistics|phy:भौतिकशास्त्र / इलेक्ट्रॉनिक्स:Physics / Electronics|che:रसायनशास्त्र:Chemistry|biochem:जैवरसायनशास्त्र:Biochemistry|bot:वनस्पतीशास्त्र:Botany|zoo:प्राणीशास्त्र:Zoology|life:जीवशास्त्र:Life Sciences|env:पर्यावरणशास्त्र:Environmental Science|micro:सूक्ष्मजीवशास्त्र:Microbiology|molbio:मॉलिक्युलर बायोलॉजी / जेनेटिक्स:Molecular Biology / Genetics|biotech:जैवतंत्रज्ञान:Biotechnology|agri:कृषी विज्ञान:Agricultural Science|animal:पशुविज्ञान:Animal Science|food:अन्नविज्ञान:Food Science|home:गृहव्यवस्थापन:Home Management|it:कॉम्प्युटर सायन्स / CA / IT:Computer Science / CA / IT|hist:इतिहास:History|geo:भूगोल:Geography|pol:राज्यशास्त्र:Political Science|pubad:लोकप्रशासन:Public Administration|eco:अर्थशास्त्र:Economics|psy:मानसशास्त्र:Psychology|geol:भूशास्त्र:Geology|soc:समाजशास्त्र:Sociology|def:संरक्षणशास्त्र:Defence Studies|lib:ग्रंथालयशास्त्र:Library Science|phil:तत्त्वज्ञान:Philosophy|logic:तर्कशास्त्र:Logic|edu:शिक्षणशास्त्र:Education|textile:टेक्सटाईल:Textile|mcom:वाणिज्य (M.Com.):Commerce (M.Com.)|art:कला / डिझाईन:Art / Design|music:भारतीय संगीत:Indian Music|child:बालविकास:Child Development");
+var DIST=list("अहिल्यानगर:Ahilyanagar|अकोला:Akola|अमरावती:Amravati|छत्रपती संभाजीनगर:Chhatrapati Sambhajinagar|बीड:Beed|भंडारा:Bhandara|बुलढाणा:Buldhana|चंद्रपूर:Chandrapur|धुळे:Dhule|गडचिरोली:Gadchiroli|गोंदिया:Gondia|हिंगोली:Hingoli|जळगाव:Jalgaon|जालना:Jalna|कोल्हापूर:Kolhapur|लातूर:Latur|मुंबई शहर:Mumbai City|मुंबई उपनगर:Mumbai Suburban|नागपूर:Nagpur|नांदेड:Nanded|नंदुरबार:Nandurbar|नाशिक:Nashik|धाराशिव:Dharashiv|पालघर:Palghar|परभणी:Parbhani|पुणे:Pune|रायगड:Raigad|रत्नागिरी:Ratnagiri|सांगली:Sangli|सातारा:Satara|सिंधुदुर्ग:Sindhudurg|सोलापूर:Solapur|ठाणे:Thane|वर्धा:Wardha|वाशिम:Washim|यवतमाळ:Yavatmal");
+
+function boxes(host,items,name){items.forEach(function(s){var l=el("label"),i=document.createElement("input");i.type="checkbox";i.name=name;i.value=s[0];l.appendChild(i);l.appendChild(el("span",[s[1],s[2]]));$(host).appendChild(l)})}
+boxes("ugBox",UG,"ugs");boxes("pgBox",PG,"pgs");
+[["ठरवलेले नाही","Not decided",""]].concat(DIST.map(function(d){return [d[0],d[1],d[0]]})).forEach(function(d){var o=el("option");o.value=d[2];o.dataset.mr=d[0];o.dataset.en=d[1];$("district").appendChild(o)});
+
+/* ---------- अर्हता नियम: [मराठी, English, विषय, २५-२-२०१९ PDF पृष्ठ] ---------- */
+var LANG=["mr","en","hi","ur","sa","ol"],SCI=["phy","che","bot","zoo","life","env","micro","biotech","biochem","agri"],MS=["math","stat","phy","che","bot","zoo","life","env"],MATH=["math","stat","elec","cs"],SOC=["hist","geo","eco","pol","soc","pubad"];
+var R68=[["भाषा","Language",LANG,4,"p2"],["पर्शियन","Persian",["fa"],4,"p2"],["अरबी","Arabic",["ar"],5,"p2"],["गणित","Mathematics",MATH,5,"p2ms"],["विज्ञान","Science",SCI,6,"p2ms"],["सामाजिक शास्त्र","Social Science",SOC,6,"p2ss"],["एकत्रित गणित-विज्ञान","Combined Maths–Science",MS,7,"p2ms"]];
+var R910=[["भाषा","Language",LANG.concat(["fl"]),8],["पर्शियन","Persian",["fa"],8],["अरबी","Arabic",["ar"],8],["गणित","Mathematics",MATH,8],["विज्ञान","Science",SCI,9],["इतिहास","History",["hist","soc","pol"],9],["भूगोल","Geography",["geo"],9],["एकत्रित गणित-विज्ञान","Combined Maths–Science",MS,9],["सामाजिक शास्त्र","Social Science",SOC,9],["संरक्षणशास्त्र","Defence Studies",["def"],10]];
+var R1112=[["भाषा","Language",["lang"],12],["पर्शियन","Persian",["fa"],12],["अरबी","Arabic",["ar"],12],["महाराष्ट्री प्राकृत","Maharashtri Prakrit",["mhp"],12],["गणित","Mathematics",["math","stat"],13],["इतिहास/भूगोल/राज्यशास्त्र/अर्थशास्त्र इ.","History/Geography/Pol. Sci./Economics etc.",["hist","geo","pol","pubad","eco","psy","geol","soc","def","lib","phil"],13],["तर्कशास्त्र / तत्त्वज्ञान","Logic / Philosophy",["logic","phil"],13],["वस्त्रशास्त्र","Textile",["textile"],13],["शिक्षणशास्त्र","Education",["edu"],14],["भौतिकशास्त्र","Physics",["phy"],14],["रसायनशास्त्र","Chemistry",["che","biochem"],14],["जीवशास्त्र","Biology",["bot","zoo","env","life","micro","molbio","biotech","agri"],14],["पशुविज्ञान","Animal Science",["animal"],15],["कृषीविज्ञान","Agricultural Science",["agri","biotech","bot","life","micro"],15],["अन्नविज्ञान","Food Science",["food"],15],["गृहव्यवस्थापन","Home Management",["home"],16],["माहिती तंत्रज्ञान (तक्त्यात B.Ed. अट नमूद नाही)","Information Technology (table lists no B.Ed.)",["it"],16,true],["पुस्तपालन / वाणिज्य संघटन (काही M.Com. शाखा चालत नाहीत)","Book-keeping / Commerce (some M.Com. branches excluded)",["mcom"],16],["चिटणीसाची कार्यपद्धती / सहकार","Secretarial Practice / Co-operation",["mcom"],17],["कला विषय","Art subjects",["art"],17],["भारतीय संगीत","Indian Music",["music"],17],["बालविकास","Child Development",["child"],17],["पर्यावरण शिक्षण","Environment Education",["env"],18]];
+var P25="references/02-corrigendum-2019-02-25.pdf#page=";
+function has(a,b){return b.some(function(x){return a.indexOf(x)>-1})}
+function names(keys,arr,items){var f=items.filter(function(s){return arr.indexOf(s[0])>-1&&keys.indexOf(s[0])>-1});return [f.map(function(s){return s[1]}).join(", "),f.map(function(s){return s[2]}).join(", ")]}
+
+function evaluate(p){
+ var out=[];
+ function push(level,r,status,why,page,exam){out.push({level:level,name:[r[0],r[1]],status:status,why:why,page:page,exam:exam})}
+ var teach=p.ded==="yes"||p.bed==="yes",doing=p.ded==="doing"||p.bed==="doing",AS=["सर्व विषय","All subjects"];
+ if(p.integ==="bel"&&p.hsc==="50")push("1-5",AS,"ok",["१२ वी ५०% + B.El.Ed.","HSC 50% + B.El.Ed."],3,"p1");
+ else if(p.ded==="yes"&&p.hsc==="50")push("1-5",AS,"ok",["१२ वी ५०% + D.Ed.","HSC 50% + D.Ed."],3,"p1");
+ else if(p.ded==="yes"&&p.hsc==="45")push("1-5",AS,"warn",["१२ वी ४५% चा पर्याय फक्त NCTE २००२ नियमांनुसार D.Ed. केलेल्यांसाठी.","The 45% route is only for D.Ed. done under the NCTE 2002 norms."],3,"p1");
+ else if(p.ded==="doing"&&(p.hsc==="50"||p.hsc==="45"))push("1-5",AS,"wait",["D.Ed. पूर्ण झाल्यावर. गुणांची अटही तपासा.","After you finish D.Ed. Check the marks condition too."],3,"p1");
+ R68.forEach(function(r){
+  if(!has(p.ugs,r[2]))return;
+  var s=names(p.ugs,r[2],UG),st=null,why=null;
+  if(p.integ!=="no"&&p.hsc==="50"){st="ok";why=["१२ वी ५०% + ४ वर्षांचा एकात्मिक अभ्यासक्रम ("+s[0]+")","HSC 50% + 4-year integrated course ("+s[1]+")"]}
+  else if(teach&&p.ug==="50"){st="ok";why=["पदवी ५०% ("+s[0]+") + D.Ed./B.Ed.","Degree 50% ("+s[1]+") + D.Ed./B.Ed."]}
+  else if(p.bed==="yes"&&p.ug==="45"){st="warn";why=["४५% पर्याय फक्त NCTE २००२ नियमांनुसार १ वर्षाचे B.Ed. केलेल्यांसाठी.","The 45% route is only for a one-year B.Ed. under the NCTE 2002 norms."]}
+  else if(doing&&(p.ug==="50"||p.ug==="45")){st="wait";why=["D.Ed./B.Ed. पूर्ण झाल्यावर ("+s[0]+").","After you finish D.Ed./B.Ed. ("+s[1]+")."]}
+  if(st)push("6-8",r,st,why,r[3],r[4]);
+ });
+ R910.forEach(function(r){
+  if(!has(p.ugs,r[2])||p.ug!=="50")return;
+  var s=names(p.ugs,r[2],UG);
+  if(p.bed==="yes"||p.integ==="baed")push("9-10",r,"ok",["पदवी ५०% ("+s[0]+") + B.Ed. / B.A.Ed./B.Sc.Ed.","Degree 50% ("+s[1]+") + B.Ed. / B.A.Ed./B.Sc.Ed."],r[3],"tait");
+  else if(p.bed==="doing")push("9-10",r,"wait",["B.Ed. पूर्ण झाल्यावर ("+s[0]+").","After you finish B.Ed. ("+s[1]+")."],r[3],"tait");
+ });
+ if(p.pe!=="no"&&p.ug!=="none")push("9-10",["शारीरिक शिक्षण","Physical Education"],"warn",["अनेक पर्यायी अटी आहेत — तक्ता स्वतः वाचा.","There are many alternative conditions — read the table."],10,"tait");
+ if(p.pg==="50"){
+  R1112.forEach(function(r){
+   if(!has(p.pgs,r[2]))return;
+   var s=names(p.pgs,r[2],PG);
+   if(r[4]||p.bed==="yes"||p.integ==="baed")push("11-12",r,"ok",["PG ५०% ("+s[0]+")"+(r[4]?"":" + B.Ed."),"PG 50% ("+s[1]+")"+(r[4]?"":" + B.Ed.")],r[3],"tait");
+   else if(p.bed==="doing")push("11-12",r,"wait",["B.Ed. पूर्ण झाल्यावर ("+s[0]+").","After you finish B.Ed. ("+s[1]+")."],r[3],"tait");
+  });
+  if(p.pe==="mped"&&p.ug==="50")push("11-12",["आरोग्य व शारीरिक शिक्षण","Health and Physical Education"],"ok",["पदवी ५०% + M.P.Ed.","Degree 50% + M.P.Ed."],18,"tait");
+ }
+ return out;
+}
+
+var LEVEL={"1-5":["१ ते ५","1 to 5"],"6-8":["६ ते ८","6 to 8"],"9-10":["९ ते १०","9 to 10"],"11-12":["११ ते १२","11 to 12"]};
+var BADGE={ok:[["तपासण्यासारखा पर्याय","Worth checking"],""],warn:[["अटी नीट तपासा","Check conditions"]," warn"],wait:[["अभ्यासक्रम पूर्ण होणे बाकी","Course not finished"]," info"]};
+function examText(o,p){
+ if(o.level==="1-5")return (p.t1==="yes"?"TET I ✔":"TET Paper I")+" + TAIT";
+ if(o.level==="6-8"){var done=o.exam==="p2ms"?p.t2==="ms":o.exam==="p2ss"?p.t2==="ss":p.t2!=="no";return (done?"TET II ✔":o.exam==="p2ms"?"TET II (Maths–Science)":o.exam==="p2ss"?"TET II (Social Science)":"TET Paper II")+" + TAIT"}
+ return "TAIT";
+}
+function renderResult(){
+ var host=$("resultBody"),p=S.profile;host.textContent="";
+ if(!p){host.appendChild(el("p",["रोड मॅप बनवल्यावर पदे इथे दिसतील.","Your posts appear here after you make your road map."]));return}
+ var rows=evaluate(p);
+ if(p.bed==="yes"&&p.ded!=="yes"&&p.integ!=="bel")host.appendChild(el("div",["इ. १–५: फक्त B.Ed. वर प्राथमिक पद धरू नका. सर्वोच्च न्यायालयाच्या ११-८-२०२३ च्या निकालानंतर D.Ed./D.El.Ed. (किंवा B.El.Ed.) मार्ग तपासा.","Classes 1–5: do not count on B.Ed. alone. After the Supreme Court judgment of 11-8-2023, look at the D.Ed./D.El.Ed. (or B.El.Ed.) route."],"note"));
+ if(!rows.length)host.appendChild(el("div",["जुळणारा पर्याय सापडला नाही. विषय, गुण व D.Ed./B.Ed. तपासा. कदाचित आधी D.Ed., B.Ed. किंवा पदवी पूर्ण करणे आवश्यक असेल.","No matching option. Check subjects, marks and D.Ed./B.Ed. You may first need to complete D.Ed., B.Ed. or a degree."],"note blue"));
+ else{
+  var t=el("table",null,"stack"),b=el("tbody");
+  rows.forEach(function(o){
+   var tr=el("tr");
+   function cell(label,c){var td=el("td");td.dataset.label=T2(label[0],label[1]);add(td,c);tr.appendChild(td);return td}
+   cell(["वर्ग","Classes"],LEVEL[o.level]);cell(["विषय","Subject"],el("strong",o.name));
+   cell(["स्थिती","Status"],el("span",BADGE[o.status][0],"badge"+BADGE[o.status][1])).appendChild(el("div",o.why));
+   cell(["परीक्षा","Exams"],examText(o,p));
+   cell(["पुरावा","Source"],link(["GR २०१९ पृ. "+mr(o.page),"GR 2019 p. "+o.page],P25+o.page));
+   b.appendChild(tr);
+  });
+  t.appendChild(b);host.appendChild(t);
+ }
+ if(rows.some(function(o){return o.level==="11-12"}))host.appendChild(el("div",["इ. ११–१२: दोन विषयांच्या पूर्णवेळ पदासाठी दोन्ही विषयांत PG लागते (TAIT अधिसूचना पृ. ४).","Classes 11–12: a full-time two-subject post needs PG in both (TAIT notification p. 4)."],"note blue"));
+ host.appendChild(el("p",["नंतरच्या GR मधील सर्व बदल या यादीत नसू शकतात.","Later resolutions may have changed some of this."],"label"));
+}
+
+/* ---------- रोड मॅप ---------- */
+var DOCS=list("१० वी गुणपत्रिका व प्रमाणपत्र:Std 10 marksheet and certificate|१२ वी गुणपत्रिका:Std 12 marksheet|D.Ed. प्रमाणपत्र (असल्यास):D.Ed. certificate (if any)|पदवी गुणपत्रिका व प्रमाणपत्र:Degree marksheets and certificate|PG गुणपत्रिका (असल्यास):PG marksheets (if any)|B.Ed. प्रमाणपत्र (असल्यास):B.Ed. certificate (if any)|TET / CTET प्रमाणपत्र:TET / CTET certificate|TAIT गुणपत्रक:TAIT score card|फोटो ओळखपत्र (सर्वत्र नाव जुळते का पाहा):Photo ID (check your name matches everywhere)|अधिवास (Domicile) प्रमाणपत्र:Domicile certificate|जात व वैधता प्रमाणपत्र (लागू असल्यास):Caste and validity certificates (if applicable)|नॉन-क्रिमीलेयर / EWS (लागू असल्यास):Non-creamy layer / EWS (if applicable)|दिव्यांगत्व प्रमाणपत्र व UDID (लागू असल्यास):Disability certificate and UDID (if applicable)|इतर आरक्षण प्रमाणपत्र (लागू असल्यास):Other reservation certificates (if applicable)|फोटो, स्वाक्षरी, अंगठा, प्रतिज्ञापत्राच्या स्कॅन प्रती:Scans of photo, signature, thumb print and declaration");
+function roadSteps(){
+ var p=S.profile,rows=p?evaluate(p):[];
+ var qualified=rows.some(function(o){return o.status!=="wait"});
+ var school=rows.filter(function(o){return o.level==="1-5"||o.level==="6-8"});
+ var needTet=school.length>0;
+/* प्रत्येक लागणारा पेपर उत्तीर्ण असल्याशिवाय पायरी पूर्ण नाही */
+ var need1=school.some(function(o){return o.level==="1-5"}),mid=school.filter(function(o){return o.level==="6-8"});
+ var pass1=need1&&p.t1==="yes",pass2=mid.some(function(o){return o.exam==="p2ms"?p.t2==="ms":o.exam==="p2ss"?p.t2==="ss":p.t2!=="no"});
+ var tetDone=needTet&&(!need1||pass1)&&(!mid.length||pass2);
+ var tetNote=tetDone||!needTet?null:pass1?["Paper I उत्तीर्ण ✔ — इ. ६–८ च्या पदांसाठी Paper II अजून बाकी.","Paper I passed ✔ — Paper II is still needed for classes 6–8."]:pass2?["Paper II उत्तीर्ण ✔ — इ. १–५ च्या पदांसाठी Paper I अजून बाकी.","Paper II passed ✔ — Paper I is still needed for classes 1–5."]:null;
+ var docs=Object.keys(S.docs).length;
+ return [
+  {t:["तुमची माहिती भरा","Tell us about yourself"],d:["दोन मिनिटे लागतात.","It takes two minutes."],done:!!p,go:["माहिती भरा","Fill the form"],href:"#check"},
+  {t:["शैक्षणिक पात्रता पूर्ण करा","Complete your qualification"],d:!p?["D.Ed., B.Ed. किंवा पदवी-विषय पद ठरवतात.","D.Ed., B.Ed. and your degree subjects decide the posts."]:qualified?["तुमच्या माहितीला जुळणारे पर्याय खाली आहेत.","Options matching your answers are listed below."]:["अभ्यासक्रम, गुण किंवा विषय तपासा. बदल झाल्यास माहिती पुन्हा भरा.","Check your course, marks or subjects. Update your answers when they change."],done:qualified,go:["माहिती बदला","Update answers"],href:"#check"},
+  {t:["MAHA TET / CTET उत्तीर्ण व्हा","Pass MAHA TET / CTET"],d:p&&!needTet&&qualified?["तुमच्या पर्यायांसाठी (९–१२) सहसा TET लागत नाही. जाहिरात तपासा.","Your options (9–12) usually need no TET. Check the advertisement."]:tetNote||["इ. १–८ साठी आवश्यक. आजपासून रोज सराव करा.","Needed for classes 1–8. Start practising every day."],done:tetDone,skip:!!p&&qualified&&!needTet,go:["सराव सुरू करा","Start practising"],href:"#practice"},
+  {t:["TAIT परीक्षा द्या","Take TAIT"],d:["भरतीतील गुणवत्ता TAIT गुणांवर. अधिसूचनेवर लक्ष ठेवा.","Selection merit uses your TAIT score. Watch for the notification."],done:!!p&&p.tait==="yes",go:["TAIT मॉक द्या","Take a TAIT mock"],href:"#practice"},
+  {t:["PAVITRA नोंदणी व पसंतीक्रम","Register on PAVITRA and give preferences"],d:["जाहिरात आल्यावर स्व-प्रमाणपत्र भरा.","Self-certify when the advertisement is out."],done:!!S.road.pav,manual:"pav",go:["पायऱ्या पाहा","See the steps"],href:"#guide"},
+  {t:["कागदपत्र पडताळणी व नियुक्ती","Document verification and appointment"],d:["कागदपत्रे तयार: "+mr(docs)+" / "+mr(DOCS.length),"Documents ready: "+docs+" / "+DOCS.length],done:!!S.road.verify,manual:"verify",go:["कागदपत्रांची यादी","Document checklist"],href:"#guide"}
+ ];
+}
+function roadPercent(steps){var use=steps.filter(function(s){return !s.skip});return Math.round(use.filter(function(s){return s.done}).length*100/use.length)}
+function renderRoad(){
+ var host=$("roadBody"),steps=roadSteps(),pct=roadPercent(steps),now=null;host.textContent="";
+ steps.forEach(function(s,i){if(now===null&&!s.done&&!s.skip)now=i});
+ var n=el("div",null,"card next");
+ if(now===null){n.appendChild(el("h3",["🎉 सर्व पायऱ्या पूर्ण! अभिनंदन.","🎉 Every step done! Congratulations."]))}
+ else{n.appendChild(el("p",["👉 आता पुढचे पाऊल","👉 Your next step"],"label"));n.appendChild(el("h3",steps[now].t));n.appendChild(el("p",steps[now].d));n.appendChild(el("a",steps[now].go,"btn gold"));n.lastChild.href=steps[now].href}
+ host.appendChild(n);
+ var bar=el("div",null,"bar"),fill=el("i");fill.style.width=pct+"%";bar.appendChild(fill);host.appendChild(bar);
+ host.appendChild(el("p",[mr(pct)+"% वाटचाल पूर्ण",pct+"% of the way"],"label"));
+ var ol=el("ol",null,"road");
+ steps.forEach(function(s,i){
+  var li=el("li",null,s.skip?"skip":s.done?"done":i===now?"now":""),card=el("div",null,"card");
+  li.appendChild(el("span",s.done?"✓":s.skip?"–":[mr(i+1),String(i+1)],"dot"));
+  card.appendChild(el("h3",s.t));card.appendChild(el("p",s.d,"label"));
+  if(s.manual){var l=el("label",null,"check"),c=document.createElement("input");c.type="checkbox";c.checked=!!s.done;c.dataset.road=s.manual;c.addEventListener("change",function(){S.road[s.manual]=c.checked;save();renderRoad();stats()});l.appendChild(c);l.appendChild(el("span",["हे पूर्ण झाले","I have done this"]));card.appendChild(l)}
+  li.appendChild(card);ol.appendChild(li);
+ });
+ host.appendChild(ol);
+}
+
+/* ---------- टिपणे ---------- */
+var NOTES={
+ ped:[["बालमानसशास्त्र व अध्यापन","Child psychology and pedagogy"],[["पियाजे: संवेदी-कारक (०–२), क्रियापूर्व (२–७), मूर्त क्रिया (७–११), औपचारिक क्रिया (११+).","Piaget: sensorimotor (0–2), pre-operational (2–7), concrete (7–11), formal (11+)."],["व्हायगॉट्स्की: सामाजिक संवादातून शिकणे; ZPD; आधार (scaffolding).","Vygotsky: learning through social interaction; ZPD; scaffolding."],["आकारिक मूल्यमापन शिकताना; संकलित मूल्यमापन शेवटी.","Formative assessment during learning; summative at the end."],["RTE २००९: ६–१४ वयोगटाला मोफत व सक्तीचे शिक्षण.","RTE 2009: free and compulsory education for ages 6–14."]]],
+ mar:[["मराठी भाषा","Marathi"],[["शब्दांच्या जाती ८: ४ विकारी, ४ अविकारी."],["प्रयोग ३: कर्तरी, कर्मणी, भावे."],["समासाचे प्रमुख प्रकार ४: अव्ययीभाव, तत्पुरुष, द्वंद्व, बहुव्रीही."],["विभक्ती ८."]]],
+ eng:[["इंग्रजी","English"],[["Subject–verb agreement: She goes; They go."],["Present perfect: has/have + past participle."],["a/an indefinite, the definite; 'an' before a vowel sound."],["Passive: object + be + V3."]]],
+ math:[["गणित / गणितीय क्षमता","Maths / numerical ability"],[["टक्केवारी = भाग ÷ एकूण × १००.","Percent = part ÷ whole × 100."],["सरासरी = बेरीज ÷ संख्या.","Average = sum ÷ count."],["सरळव्याज = मुद्दल × दर × वर्षे ÷ १००.","Simple interest = principal × rate × years ÷ 100."],["km/h ला m/s करण्यासाठी ५/१८ ने गुणा.","To turn km/h into m/s multiply by 5/18."],["त्रिकोणाचे कोन १८०°; वर्तुळ क्षेत्रफळ πr².","Triangle angles add to 180°; circle area πr²."]]],
+ sci:[["विज्ञान","Science"],[["प्रकाशसंश्लेषण: CO₂ + पाणी + प्रकाश → ग्लुकोज + O₂.","Photosynthesis: CO₂ + water + light → glucose + O₂."],["तंतुकणिका: पेशीचे ऊर्जाकेंद्र.","Mitochondria: the powerhouse of the cell."],["२५°C ला pH ७ उदासीन; कमी आम्ल, जास्त आम्लारी.","At 25°C pH 7 is neutral; lower is acid, higher is base."],["F = ma.","F = ma."],["व्हिटॅमिन C अभाव: स्कर्व्ही; D अभाव: मुडदूस.","Lack of vitamin C: scurvy; of vitamin D: rickets."]]],
+ evs:[["परिसर अभ्यास","Environmental studies"],[["जलचक्र: बाष्पीभवन → संघनन → पर्जन्य.","Water cycle: evaporation → condensation → precipitation."],["प्रमुख नद्या: गोदावरी, कृष्णा, भीमा, तापी.","Main rivers: Godavari, Krishna, Bhima, Tapi."],["महाराष्ट्र स्थापना: १ मे १९६०.","Maharashtra formed: 1 May 1960."],["अन्नसाखळी उत्पादकांपासून सुरू होते.","A food chain starts with producers."]]],
+ soc:[["सामाजिक शास्त्र","Social science"],[["राज्यघटना २६ जानेवारी १९५० पासून लागू.","The Constitution came into force on 26 January 1950."],["मसुदा समितीचे अध्यक्ष: डॉ. आंबेडकर.","Drafting Committee chairman: Dr Ambedkar."],["शिवराज्याभिषेक: १६७४, रायगड.","Shivaji's coronation: 1674, Raigad."],["१८४८ पुणे: जोतीराव व सावित्रीबाई फुले यांची मुलींची शाळा.","1848 Pune: the Phules' school for girls."]]],
+ intel:[["बुद्धिमत्ता (तर्क)","Reasoning"],[["मालिकेत आधी फरक, मग गुणोत्तर, मग वर्ग/घन तपासा.","In a series check differences, then ratios, then squares and cubes."],["सांकेतिक भाषेत अक्षरांचे क्रमांक वापरा.","In coding questions use letter positions."],["दिशा प्रश्नात आकृती काढा.","Draw a sketch for direction questions."],["वर्गीकरणात तिघांतील समान गुणधर्म शोधा.","For odd-one-out find what the other three share."]]]
+};
+var Q=window.QUESTIONS||[],TOPICS=Object.keys(NOTES);
+function renderNotes(){TOPICS.forEach(function(k){var d=el("details"),ul=el("ul");d.appendChild(el("summary",NOTES[k][0]));NOTES[k][1].forEach(function(x){ul.appendChild(el("li",[x[0],x[1]]))});d.appendChild(ul);$("notesBody").appendChild(d)})}
+
+/* ---------- प्रश्न ---------- */
+function qCard(q,n,onPick){
+ var c=el("div",null,"card q"),p=el("p",null,"qt");p.appendChild(N(n));p.appendChild(document.createTextNode(". "));p.appendChild(L(q[1],q[2]||q[1]));c.appendChild(p);
+ q[3].forEach(function(o,i){c.appendChild(btn([o,q[4]?q[4][i]:o],"opt",function(){onPick(i,c,this)}))});
+ return c;
+}
+function reveal(c,q,choice){
+ var o=all(".opt",c);o[q[5]].classList.add("right");if(choice!==q[5])o[choice].classList.add("wrong");
+ var r=el("p",[(choice===q[5]?"✅ बरोबर! ":"❌ चूक. ")+q[6],(choice===q[5]?"✅ Correct! ":"❌ Not quite. ")+(q[7]||q[6])]);r.setAttribute("role","status");c.appendChild(r);
+}
+function record(id,ok){var k=Q[id][0];if(!isObj(S.stats[k]))S.stats[k]={};if(S.stats[k][id]==null){S.stats[k][id]=ok?1:0;save()}}
+function practiceCard(id,n,after,prev){
+ var done=false,q=Q[id];
+ var card=qCard(q,n,function(i,c){if(done)return;done=true;reveal(c,q,i);record(id,i===q[5]);after(i===q[5],i)});
+ if(prev>=0&&prev<4){done=true;reveal(card,q,prev)}
+ return card;
+}
+function solved(){var n=0;TOPICS.forEach(function(k){if(isObj(S.stats[k]))n+=Object.keys(S.stats[k]).length});return n}
+
+/* आजचे ५ */
+function dayKey(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function streak(){var d=new Date(),n=0;if(!S.daily[dayKey(d)])d.setDate(d.getDate()-1);while(S.daily[dayKey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function rng(seed){var h=0,i;for(i=0;i<seed.length;i++)h=(h*31+seed.charCodeAt(i))>>>0;return function(){h=(h*1664525+1013904223)>>>0;return h/4294967296}}
+function shuffle(a,r){r=r||Math.random;for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function idsOf(topics){var out=[];Q.forEach(function(q,i){if(topics.indexOf(q[0])>-1)out.push(i)});return out}
+function renderDaily(){
+ var host=$("dailyBox"),today=dayKey(new Date()),rec=S.daily[today];host.textContent="";
+ if(rec){
+  var c=el("div",null,"card next");c.appendChild(el("h3",["🎉 आजचे ५ प्रश्न पूर्ण! "+mr(rec.s)+" / "+mr(5),"🎉 Today's 5 done! "+rec.s+" / 5"]));
+  c.appendChild(el("p",["उद्या पुन्हा या आणि तुमची सलग मालिका टिकवा.","Come back tomorrow to keep your streak."]));host.appendChild(c);
+ }else{
+  var run=S.dailyRun;
+  if(!(run.d===today&&Array.isArray(run.ids)&&isObj(run.a)&&run.ids.every(function(i){return Q[i]})))run=S.dailyRun={d:today,ids:shuffle(idsOf(planTopics()),rng(today)).slice(0,5),a:{}};
+  run.ids.forEach(function(id,n){host.appendChild(practiceCard(id,n+1,function(ok,i){
+   run.a[id]=i;
+   if(Object.keys(run.a).length===run.ids.length){S.daily[today]={s:run.ids.filter(function(x){return run.a[x]===Q[x][5]}).length};S.dailyRun={};renderDaily()}
+   save();stats();
+  },run.a[id]))});
+ }
+ var s=streak();$("dailyStat").textContent="";$("dailyStat").appendChild(L("🔥 सलग "+mr(s)+" दिवस","🔥 "+s+"-day streak"));
+}
+var BADGES=[
+ [["🧭 रोड मॅप तयार","🧭 Road map made"],function(){return !!S.profile}],
+ [["✍️ पहिले आजचे ५","✍️ First daily 5"],function(){return Object.keys(S.daily).length>0}],
+ [["🔥 ३ दिवस सलग","🔥 3-day streak"],function(){return streak()>=3}],
+ [["🏆 ७ दिवस सलग","🏆 7-day streak"],function(){return streak()>=7}],
+ [["📝 पहिली मॉक टेस्ट","📝 First mock test"],function(){return S.mocks.length>0}],
+ [["💯 ५० प्रश्न","💯 50 questions"],function(){return solved()>=50}],
+ [["📁 कागदपत्रे तयार","📁 Documents ready"],function(){return Object.keys(S.docs).length>=10}]
+];
+function stats(){
+ $("stStreak").textContent="";$("stStreak").appendChild(N(streak()));
+ $("stSolved").textContent="";$("stSolved").appendChild(N(solved()));
+ var p=roadPercent(roadSteps());$("stRoad").textContent="";$("stRoad").appendChild(L(mr(p)+"%",p+"%"));
+ var h=$("badges");h.textContent="";BADGES.forEach(function(b){var on=b[1]();var s=el("span",b[0],"badge"+(on?"":" info"));if(!on){s.style.opacity=".55";s.setAttribute("aria-label",T2("अजून मिळालेला नाही: ","Not yet earned: ")+T2(b[0][0],b[0][1]))}h.appendChild(s)});
+}
+
+/* विषयानुसार */
+function topicStat(){var s=S.stats[$("topicSel").value]||{},ids=Object.keys(s),ok=ids.filter(function(i){return s[i]===1}).length,h=$("topicStat");h.textContent="";h.appendChild(L("सोडवलेले: "+mr(ids.length)+" · बरोबर (पहिला प्रयत्न): "+mr(ok),"Solved: "+ids.length+" · Right first time: "+ok))}
+function renderTopic(){
+ var host=$("qBox");host.textContent="";
+ idsOf([$("topicSel").value]).forEach(function(id,n){host.appendChild(practiceCard(id,n+1,function(){topicStat();stats()}))});
+ topicStat();
+}
+TOPICS.forEach(function(k){var o=el("option");o.value=k;o.dataset.mr=NOTES[k][0][0];o.dataset.en=NOTES[k][0][1];$("topicSel").appendChild(o)});
+$("topicSel").addEventListener("change",renderTopic);
+
+/* मॉक */
+var MOCK={tait:["TAIT",{math:8,mar:5,eng:5,intel:12}],p1:["TET Paper I",{ped:6,mar:6,eng:6,math:6,evs:6}],p2ms:["TET II Maths–Science",{ped:6,mar:6,eng:6,math:6,sci:6}],p2ss:["TET II Social Science",{ped:6,mar:6,eng:6,soc:12}]};
+var timerId=null;
+function startMock(key,saved){
+ var m=MOCK[key],ids=[];
+ if(saved)ids=saved.ids;else Object.keys(m[1]).forEach(function(k){ids=ids.concat(shuffle(idsOf([k])).slice(0,m[1][k]))});
+ var host=$("mockBox");host.textContent="";clearInterval(timerId);
+ var run=S.mockRun=saved||{k:key,ids:ids,a:{},end:Date.now()+ids.length*(key==="tait"?36:60)*1000},ans=[],end=run.end;save();
+ var tm=el("p");tm.id="timer";host.appendChild(tm);
+ ids.forEach(function(id,n){host.appendChild(qCard(Q[id],n+1,function(i,c,b){if(c.dataset.locked)return;ans[n]=i;run.a[n]=i;save();all(".opt",c).forEach(function(x){x.classList.toggle("pick",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")})}))});
+ var sub=btn(["टेस्ट सबमिट करा","Submit test"],"gold",finish);sub.id="mockSubmit";host.appendChild(sub);
+ all(".q",host).forEach(function(c,n){var i=run.a[n];if(i>=0&&i<4){ans[n]=i;var o=all(".opt",c);o[i].classList.add("pick");o[i].setAttribute("aria-pressed","true")}});
+ function finish(){
+  clearInterval(timerId);var score=0;
+  all(".q",host).forEach(function(c,n){c.dataset.locked="1";var q=Q[ids[n]];if(ans[n]===q[5])score++;if(ans[n]==null){all(".opt",c)[q[5]].classList.add("right");c.appendChild(el("p",["सोडवलेला नाही. "+q[6],"Not answered. "+(q[7]||q[6])]))}else reveal(c,q,ans[n])});
+  var pct=Math.round(score*100/ids.length);
+  sub.remove();tm.textContent="";tm.appendChild(L("निकाल: "+mr(score)+" / "+mr(ids.length)+" ("+mr(pct)+"%)","Score: "+score+" / "+ids.length+" ("+pct+"%)"));
+  S.mockRun={};S.mocks.unshift({n:m[0],s:score,t:ids.length,d:dayKey(new Date())});S.mocks=S.mocks.slice(0,10);save();renderHist();stats();tm.scrollIntoView({block:"center"});
+ }
+ function tick(){var s=Math.max(0,Math.round((end-Date.now())/1000)),t=Math.floor(s/60)+":"+("0"+s%60).slice(-2);tm.textContent="";tm.appendChild(L("⏱ उरलेला वेळ: "+mr(t),"⏱ Time left: "+t));if(s<=0)finish()}
+ timerId=setInterval(tick,1000);tick();if(!saved)tm.scrollIntoView({block:"start"});
+}
+function resumeMock(){var r=S.mockRun;if(MOCK[r.k]&&Array.isArray(r.ids)&&r.ids.length&&r.ids.every(function(i){return Q[i]})&&isObj(r.a)&&r.end>0){startMock(r.k,r);return true}S.mockRun={};return false}
+all("[data-mock]").forEach(function(b){b.addEventListener("click",function(){startMock(b.dataset.mock)})});
+function renderHist(){var h=$("mockHist");h.textContent="";if(!S.mocks.length){h.appendChild(el("li",["अजून टेस्ट दिलेली नाही.","No test taken yet."]));return}S.mocks.forEach(function(x){h.appendChild(el("li",x.d+" — "+x.n+": "+x.s+"/"+x.t))})}
+
+/* योजना */
+function planTopics(){
+ var p=S.profile;if(!p)return ["ped","mar","eng","math","intel"];
+ var ex={};evaluate(p).forEach(function(o){ex[o.exam]=1});
+ var set={math:1,intel:1,mar:1,eng:1};
+ if((ex.p1&&p.t1!=="yes")||((ex.p2||ex.p2ms||ex.p2ss)&&p.t2==="no"))set.ped=1;
+ if(ex.p1&&p.t1!=="yes")set.evs=1;
+ if(ex.p2ms&&p.t2!=="ms")set.sci=1;
+ if(ex.p2ss&&p.t2!=="ss")set.soc=1;
+ return TOPICS.filter(function(k){return set[k]});
+}
+function renderPlan(){
+ var p=S.profile,host=$("planBody"),topics=planTopics(),h=p?Number(p.hours)||2:2,k=0;host.textContent="";
+ $("planIntro").textContent="";$("planIntro").appendChild(L("रोज "+mr(h)+" तास: "+mr(h*30)+" मिनिटे वाचन, "+mr(h*20)+" मिनिटे प्रश्न, "+mr(h*10)+" मिनिटे उजळणी.",h+" hour(s) a day: "+h*30+" min reading, "+h*20+" min questions, "+h*10+" min revision."));
+ for(var w=1;w<=8;w++){
+  var d=el("details");if(w===1)d.open=true;
+  var ph=w<=4?["पाया","basics"]:w<=6?["सराव","practice"]:["मॉक व उजळणी","mocks and revision"];
+  d.appendChild(el("summary",["आठवडा "+mr(w)+" — "+ph[0],"Week "+w+" — "+ph[1]]));
+  for(var day=1;day<=7;day++){
+   var text;
+   if(day===6)text=["मॉक टेस्ट द्या आणि चुका लिहा","Take a mock test and note mistakes"];
+   else if(day===7)text=["आठवड्याची उजळणी","Revise the week"];
+   else{var t=NOTES[topics[k%topics.length]][0];k++;text=t}
+   check(d,["दिवस "+mr(day)+": "+text[0],"Day "+day+": "+text[1]],S.plan,w+"-"+day,planProgress);
+  }
+  host.appendChild(d);
+ }
+ planProgress();
+}
+function check(host,label,store,key,after){var l=el("label",null,"check"),i=document.createElement("input");i.type="checkbox";i.checked=!!store[key];i.addEventListener("change",function(){if(i.checked)store[key]=1;else delete store[key];save();after()});l.appendChild(i);l.appendChild(el("span",label));host.appendChild(l)}
+function progress(bar,stat,n,t){$(bar).style.width=Math.min(100,Math.round(n*100/t))+"%";var h=$(stat);h.textContent="";h.appendChild(L("पूर्ण: "+mr(n)+" / "+mr(t),"Done: "+n+" / "+t))}
+function planProgress(){progress("planBar","planStat",Object.keys(S.plan).length,56)}
+function docProgress(){progress("docBar","docStat",Object.keys(S.docs).length,DOCS.length);renderRoad();stats()}
+function renderDocs(){DOCS.forEach(function(d,i){check($("docList"),d,S.docs,String(i),docProgress)});progress("docBar","docStat",Object.keys(S.docs).length,DOCS.length)}
+
+/* ---------- प्रश्नपत्रिका (mahatet.in) ---------- */
+function renderPapers(){
+ var names={P1:["पेपर १ (इ. १–५)","Paper I (classes 1–5)"],P2_MS:["पेपर २ गणित-विज्ञान (इ. ६–८)","Paper II Maths–Science (6–8)"],P2_SS:["पेपर २ सामाजिक शास्त्र (इ. ६–८)","Paper II Social Science (6–8)"]};
+ var langs={Marathi:["मराठी","Marathi"],English:["इंग्रजी","English"]};
+ [["2025",["P1","P2_MS","P2_SS"],["Marathi","English"],true,{P1_Marathi:14,P1_English:17,P2_MS_Marathi:16,P2_MS_English:10,P2_SS_Marathi:17,P2_SS_English:12}],
+  ["2024",["P1","P2_MS","P2_SS"],["Marathi","English"],true,{P1_Marathi:19,P1_English:19,P2_MS_Marathi:17,P2_MS_English:18,P2_SS_Marathi:17,P2_SS_English:16}],
+  ["2021",["P1"],["Marathi"],false,{P1_Marathi:13}]].forEach(function(y,yi){
+  var d=el("details");if(yi===0)d.open=true;d.appendChild(el("summary",["MAHA TET "+mr(y[0]),"MAHA TET "+y[0]]));
+  y[1].forEach(function(pp){y[2].forEach(function(lg){
+   var row=el("div",null,"paper"),mb=y[4][pp+"_"+lg];
+   var info=el("div"),pid=y[0]+"_"+(pp==="P1"?"P1_"+lg:"P2_"+lg+"_"+pp.slice(3));info.appendChild(el("strong",names[pp]));info.appendChild(el("div",[langs[lg][0]+" · "+mr(mb)+" MB",langs[lg][1]+" · "+mb+" MB"],"label"));
+   var base="papers/tet-"+y[0]+"_"+(pp==="P1"?"P1_"+lg:"P2_"+lg+"_"+pp.slice(3)),acts=el("div",null,"row");
+   acts.appendChild(link(["प्रश्नपत्रिका","Question paper"],base+"-paper.pdf","btn"));
+   if(y[3])acts.appendChild(link(["उत्तरसूची","Answer key"],base+"-key.pdf","btn ghost"));
+   else acts.appendChild(el("span",["उत्तरसूची उपलब्ध नाही","No answer key published"],"label"));
+   if(KEYS[pid]){var s=el("a",["🖊️ उत्तरपत्रिका","🖊️ Answer sheet"],"btn gold");s.href="#sheet/"+pid;acts.appendChild(s)}
+   row.appendChild(info);row.appendChild(acts);d.appendChild(row);
+  })});
+  $("papersBody").appendChild(d);
+ });
+}
+
+/* ---------- उत्तरपत्रिका ---------- */
+var KEYS=window.KEYS||{},SETS=["A","B","C","D"];
+var SUB={mr:["मराठी","Marathi"],en:["इंग्रजी","English"],ped:["बालमानसशास्त्र व अध्यापन","Child psychology and pedagogy"],math:["गणित","Mathematics"],evs:["परिसर अभ्यास","Environmental studies"],sci:["विज्ञान","Science"],soc:["सामाजिक शास्त्र","Social science"]};
+/* [विभाग, पहिला प्रश्न, शेवटचा प्रश्न] — अधिकृत उत्तरसूचीतील क्रम */
+function sections(id){
+ var first=id.indexOf("English")>-1?["en","mr"]:["mr","en"];
+ var rest=id.indexOf("_P1_")>-1?[["math",91,120],["evs",121,150]]:/_MS$/.test(id)?[["math",91,120],["sci",121,150]]:[["soc",91,150]];
+ return [[first[0],1,30],[first[1],31,60],["ped",61,90]].concat(rest);
+}
+function right(k,c){return k==="a"?c===2||c===3:k==="b"?c===2||c===4:String(c)===k}
+function keyText(k){return k==="a"?"2 / 3":k==="b"?"2 / 4":k}
+function renderSheet(id){
+ var host=$("sheetBody");host.textContent="";
+ if(!KEYS[id]){host.appendChild(el("p",["ही उत्तरपत्रिका उपलब्ध नाही.","This answer sheet is not available."]));return}
+ var st=S.sheets[id];if(!isObj(st)||!isObj(st.a))st=S.sheets[id]={set:"",a:{},done:false};
+ var parts=id.split("_"),paper=parts[1]==="P1"?"Paper I":"Paper II "+(parts[3]==="MS"?"Maths–Science":"Social Science");
+ host.appendChild(el("h3","MAHA TET "+parts[0]+" · "+paper+" · "+parts[2]));
+ var top=el("div",null,"row");top.appendChild(link(["प्रश्नपत्रिका उघडा","Open the question paper"],"papers/tet-"+id+"-paper.pdf","btn"));top.appendChild(link(["अधिकृत उत्तरसूची","Official answer key"],"papers/tet-"+id+"-key.pdf","btn ghost"));host.appendChild(top);
+ var lab=el("label",null,"field");lab.appendChild(el("span",["तुमच्या प्रश्नपत्रिकेचा संच कोड","Set code printed on your paper"]));
+ var sel=document.createElement("select");sel.id="setCode";[""].concat(SETS).forEach(function(x){var o=el("option",x||"—");o.value=x;sel.appendChild(o)});sel.value=st.set;lab.appendChild(sel);host.appendChild(lab);
+ var bar=el("p",null,"sticky");bar.id="sheetCount";host.appendChild(bar);
+ var result=el("div");result.id="sheetResult";result.setAttribute("role","status");host.appendChild(result);
+ var rows=[];
+ function count(){bar.textContent="";var n=Object.keys(st.a).length;bar.appendChild(L("भरलेली उत्तरे: "+mr(n)+" / "+mr(150),"Answered: "+n+" / 150"))}
+ sections(id).forEach(function(s,si){
+  var d=el("details");if(si===0)d.open=true;var nm=SUB[s[0]];d.appendChild(el("summary",[nm[0]+" ("+mr(s[1])+"–"+mr(s[2])+")",nm[1]+" ("+s[1]+"–"+s[2]+")"]));
+  for(var q=s[1];q<=s[2];q++)(function(q){
+   var r=el("div",null,"arow");r.setAttribute("role","group");r.setAttribute("aria-label","Q"+q);r.appendChild(el("b",q+"."));
+   [1,2,3,4].forEach(function(c){var b=btn(String(c),"",function(){
+     if(st.a[q]===c)delete st.a[q];else st.a[q]=c;
+     all("button",r).forEach(function(x,i){x.setAttribute("aria-pressed",st.a[q]===i+1?"true":"false")});
+     if(st.done){st.done=false;clearMarks()}save();count()});
+    b.setAttribute("aria-pressed",st.a[q]===c?"true":"false");r.appendChild(b)});
+   rows[q]=r;d.appendChild(r);
+  })(q);
+  host.appendChild(d);
+ });
+ function clearMarks(){result.textContent="";rows.forEach(function(r){r.classList.remove("right","wrong");all("small",r).forEach(function(x){x.remove()});all("button",r).forEach(function(x){x.classList.remove("key")})})}
+ function score(){
+  clearMarks();
+  var key=KEYS[id][SETS.indexOf(st.set)];
+  if(!key){result.appendChild(el("div",["आधी संच कोड निवडा.","Choose your set code first."],"note"));st.done=false;return}
+  var total=0,got=0,cancelled=0,lines=[];
+  sections(id).forEach(function(s){
+   var g=0,t=0;
+   for(var q=s[1];q<=s[2];q++){
+    var k=key[q-1],r=rows[q],c=st.a[q];
+    if(k==="#"){cancelled++;r.appendChild(el("small",["रद्द","Cancelled"]));continue}
+    t++;
+    var ok=c!=null&&right(k,c);if(ok)g++;
+    if(c!=null)r.classList.add(ok?"right":"wrong");
+    if(!ok){all("button",r).forEach(function(x,i){if(right(k,i+1))x.classList.add("key")});r.appendChild(el("small",["उत्तर: "+keyText(k),"Answer: "+keyText(k)]))}
+    else r.appendChild(el("small","✓"));
+   }
+   got+=g;total+=t;lines.push([SUB[s[0]],g,t]);
+  });
+  st.done=true;save();
+  var pct=got*100/total,shown=Math.floor(pct*10)/10,card=el("div",null,"card next");
+  card.appendChild(el("h3",["तुमचे गुण: "+mr(got)+" / "+mr(total)+" ("+mr(shown)+"%)","Your score: "+got+" / "+total+" ("+shown+"%)"]));
+  card.appendChild(el("p",pct>=60?["६०% च्या वर 🎉","At or above 60% 🎉"]:pct>=55?["५५% च्या वर (आरक्षित प्रवर्गाची मर्यादा), ६०% च्या खाली.","At or above 55% (the reserved-category mark), below 60%."]:["५५% च्या खाली. चुका पाहा आणि पुन्हा सराव करा.","Below 55%. Look at the mistakes and practise again."]));
+  var ul=el("ul");lines.forEach(function(x){ul.appendChild(el("li",[x[0][0]+": "+mr(x[1])+" / "+mr(x[2]),x[0][1]+": "+x[1]+" / "+x[2]]))});card.appendChild(ul);
+  if(cancelled)card.appendChild(el("p",["रद्द प्रश्न ("+mr(cancelled)+") एकूणातून वगळले आहेत. अधिकृत गुणांकन वेगळे असू शकते.","Cancelled questions ("+cancelled+") are left out of the total. Official marking may differ."],"label"));
+  card.appendChild(el("p",["हा सरावाचा अंदाज आहे. शंका असल्यास अधिकृत उत्तरसूची पाहा. उत्तीर्ण गुण २०१३ च्या निर्णयानुसार.","This is a practice estimate. If in doubt, check the official key. Pass marks are from the 2013 resolution."],"label"));
+  result.appendChild(card);
+ }
+ sel.addEventListener("change",function(){st.set=sel.value;st.done=false;clearMarks();save()});
+ var acts=el("div",null,"row"),go_=btn(["गुण तपासा","Check my score"],"gold",function(){score();result.scrollIntoView({block:"center"})});go_.id="sheetCheck";acts.appendChild(go_);
+ var rs=btn(["पुन्हा सोडवा","Start over"],"danger",function(){if(!confirm(T2("या उत्तरपत्रिकेतील उत्तरे पुसायची?","Clear the answers on this sheet?")))return;delete S.sheets[id];save();renderSheet(id);window.scrollTo(0,0)});rs.id="sheetReset";acts.appendChild(rs);
+ host.appendChild(acts);count();
+ if(st.done)score();
+}
+
+/* ---------- तारखा ---------- */
+function icsText(s){return s.replace(/\\/g,"\\\\").replace(/[,;]/g,"\\$&").replace(/\r?\n/g," ")}
+function ics(x){
+ var d=x.date.replace(/-/g,""),stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+ var t=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//shikshak-margadarshak//MR","BEGIN:VEVENT","UID:"+d+"-"+Math.random().toString(36).slice(2),"DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+d,"SUMMARY:"+icsText(x.name),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+icsText(x.name),"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+ var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/calendar"}));a.download="reminder-"+x.date+".ics";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);
+}
+function renderDl(){
+ var h=$("dlList");h.textContent="";
+ S.dl.forEach(function(x,i){
+  var today=new Date();today.setHours(0,0,0,0);var n=Math.round((new Date(x.date+"T00:00:00")-today)/864e5);
+  var li=el("li");li.appendChild(el("span",x.name+" — "+x.date+" "));
+  li.appendChild(el("span",n>0?["("+mr(n)+" दिवस बाकी) ","("+n+" days left) "]:n===0?["(आज!) ","(today!) "]:["(तारीख गेली) ","(passed) "],"label"));
+  li.appendChild(btn(["कॅलेंडरमध्ये जोडा","Add to calendar"],"ghost",function(){ics(x)}));li.appendChild(document.createTextNode(" "));
+  li.appendChild(btn(["काढा","Remove"],"danger",function(){S.dl.splice(i,1);save();renderDl()}));h.appendChild(li);
+ });
+}
+$("dlAdd").addEventListener("click",function(){
+ var n=$("dlName").value.trim(),d=$("dlDate").value,m=$("dlMsg");m.textContent="";
+ if(!n||!d){m.appendChild(L("नाव आणि तारीख दोन्ही भरा.","Enter both a name and a date."));return}
+ S.dl.push({name:n,date:d});S.dl.sort(function(a,b){return a.date<b.date?-1:1});save();$("dlName").value="";$("dlDate").value="";m.appendChild(L("जोडले.","Added."));renderDl();
+});
+
+/* ---------- संदर्भ ---------- */
+[["वर्ग व विषयनिहाय अर्हता","Qualification by class and subject","02-corrigendum-2019-02-25","GR 25-2-2019","3–18"],["मूळ निर्णय","Original resolution","01-GR-2019-02-07","GR 7-2-2019","—"],["विषय-भर","Added subjects","03-corrigendum-2019-05-16","Corrigendum 16-5-2019","1"],["विषय-भर","Added subjects","04-corrigendum-2019-06-12","Corrigendum 12-6-2019","1–2"],["TET उत्तीर्ण गुण","TET pass marks","05-GR-TET-2013-08-23","GR 23-8-2013","3"],["TAIT आराखडा व शुल्क","TAIT pattern and fees","06-TAIT-2025-notification","MSCE 25-4-2025","2, 4–6"],["TET २०२६ जाहिरात","TET 2026 advertisement","07-TET-2026-advertisement","Advertisement","1–3"],["तारीख बदल","Date change","08-TET-2026-date-change","15-5-2026","2"],["परीक्षा पुढे ढकलली","Postponement","09-TET-2026-postponement","27-6-2026","1"],["अर्हता व शुल्क","Eligibility and fees","10-TET-2026-FAQ","FAQ 2026","1, 4"],["अभ्यासक्रम","Syllabus","11-TET-syllabus","Syllabus","3–6"],["प्रश्नपत्रिका रचना","Paper layout","12-TET-paper-structure","Structure","1–2"],["अर्ज सूचना","Application instructions","13-TET-instructions","Instructions","3–5"],["TET अट, जिल्हा बदली","TET condition, district transfer","14-Rayat-advertisement","Rayat (private)","2–3, 6–7"],["GR संदर्भ","Resolution references","15-DES-advertisement","DES (private)","1"]].forEach(function(r){
+ var tr=el("tr");[el("span",[r[0],r[1]]),link(r[3],"references/"+r[2]+".pdf"),"p. "+r[4]].forEach(function(c){tr.appendChild(el("td",c))});$("refBody").appendChild(tr);
+});
+(function(){var tr=el("tr");[el("span",["इ. १–५ साठी B.Ed.","B.Ed. for classes 1–5"]),link(["सर्वोच्च न्यायालय निकाल (खाजगी प्रत)","Supreme Court judgment (third-party copy)"],"https://indiankanoon.org/doc/65160769/"),"para 37"].forEach(function(c){tr.appendChild(el("td",c))});$("refBody").appendChild(tr)})();
+
+/* ---------- फॉर्म (३ पायऱ्या) ---------- */
+var F=$("form"),step=1;
+function showStep(n){
+ step=n;all("[data-step]").forEach(function(f){f.hidden=Number(f.dataset.step)!==n});
+ $("back").hidden=n===1;$("fwd").hidden=n===3;$("done").hidden=n!==3;
+ $("stepBar").style.width=Math.round(n*100/3)+"%";$("stepLabel").textContent="";$("stepLabel").appendChild(L("पायरी "+mr(n)+" / "+mr(3),"Step "+n+" of 3"));$("formMsg").textContent="";
+}
+function read(){
+ var p={};["hsc","ded","integ","ug","bed","pe","pg","t1","t2","tait","medium","district","hours"].forEach(function(k){p[k]=F.elements[k].value});
+ ["ugs","pgs"].forEach(function(k){p[k]=all('input[name="'+k+'"]:checked',F).map(function(i){return i.value})});
+ return p;
+}
+function invalid(n){
+ var p=read();
+ if(n===1&&!p.hsc)return ["१२ वी चे गुण निवडा.","Choose your HSC marks."];
+ if(n===2&&p.ug!=="none"&&!p.ugs.length)return ["पदवीचा किमान एक विषय निवडा.","Choose at least one degree subject."];
+ if(n===2&&p.pg!=="none"&&!p.pgs.length)return ["PG चा विषय निवडा.","Choose a PG subject."];
+ return null;
+}
+function go(n){var m=invalid(step);$("formMsg").textContent="";if(m){$("formMsg").appendChild(L(m[0],m[1]));if(step===2)$("pgWrap").open=true;return}showStep(n);F.scrollIntoView()}
+$("fwd").addEventListener("click",function(){go(step+1)});
+$("back").addEventListener("click",function(){showStep(step-1)});
+F.elements.pg.addEventListener("change",function(){if(F.elements.pg.value!=="none")$("pgWrap").open=true});
+F.addEventListener("submit",function(e){
+ e.preventDefault();
+ for(var n=1;n<=3;n++){var m=invalid(n);if(m){showStep(n);$("formMsg").appendChild(L(m[0],m[1]));return}}
+ S.profile=read();S.plan={};save();renderAll();location.hash="#road";
+});
+function fill(p){Object.keys(p).forEach(function(k){if(k==="ugs"||k==="pgs")all('input[name="'+k+'"]',F).forEach(function(i){i.checked=p[k].indexOf(i.value)>-1});else if(F.elements[k])F.elements[k].value=p[k]})}
+function renderAll(){
+ renderResult();renderRoad();renderPlan();renderDaily();stats();
+ var c=$("cta");c.href=S.profile?"#road":"#check";c.textContent="";c.appendChild(S.profile?L("माझा रोड मॅप उघडा →","Open my road map →"):L("माझा रोड मॅप बनवा →","Make my road map →"));
+}
+
+/* ---------- भाषा ---------- */
+function setLang(l){
+ S.lang=l;document.documentElement.lang=l;save();
+ all("option[data-mr]").forEach(function(o){o.textContent=o.dataset[l]});
+ all("[data-lang]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l?"true":"false")});
+ document.title=T2("शिक्षक भरती मार्गदर्शक","Teacher Recruitment Guide");
+ $("dlName").placeholder=T2("उदा. TET अर्ज शेवटची तारीख","e.g. Last date for TET application");
+ share();renderResult();
+}
+all("[data-lang]").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.lang)})});
+
+/* ---------- शेअर: फक्त पत्ता ---------- */
+var online=/^https?:$/.test(location.protocol),URL_=location.origin+location.pathname;
+function say(m,e){var h=$("shareMsg");h.textContent="";h.appendChild(L(m,e))}
+function share(){
+ var a=$("shareWa");
+ if(online)a.href="https://wa.me/?text="+encodeURIComponent(T2("शिक्षक भरतीची मोफत तयारी: रोड मॅप, सराव आणि प्रश्नपत्रिका ","Free teacher recruitment preparation: road map, practice and past papers ")+URL_);
+ else{a.hidden=true;$("shareCopy").hidden=true;say("वेबसाईट प्रकाशित झाल्यावर शेअर करता येईल.","Sharing works once the website is published.")}
+}
+$("shareCopy").addEventListener("click",function(){
+ var fail=function(){say("कॉपी झाले नाही. पत्ता पट्टीतून कॉपी करा.","Could not copy. Copy the address from the address bar.")};
+ if(!navigator.clipboard)return fail();
+ navigator.clipboard.writeText(URL_).then(function(){say("लिंक कॉपी झाली.","Link copied.")},fail);
+});
+
+/* ---------- पाने आणि उपटॅब ---------- */
+function tab(name){all("[data-panel]").forEach(function(p){p.hidden=p.dataset.panel!==name});all("[data-tab]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.tab===name?"true":"false")})}
+all("[data-tab]").forEach(function(b){b.addEventListener("click",function(){tab(b.dataset.tab)})});
+function route(){
+ var parts=location.hash.slice(1).split("/"),v=parts[0];if(!/^[a-z]+$/.test(v)||!document.querySelector('[data-view="'+v+'"]'))v="home";
+ all("[data-view]").forEach(function(s){s.hidden=s.dataset.view!==v});
+ all("nav.tabs a").forEach(function(a){if(a.getAttribute("href")==="#"+(v==="check"?"road":v==="sheet"?"papers":v))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+ if(v==="check")showStep(1);
+ if(v==="sheet")renderSheet(parts[1]||"");
+ if(v==="road"){renderRoad();renderResult()}
+ window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);
+$("clearAll").addEventListener("click",function(){if(!confirm(T2("तुमची सर्व साठवलेली माहिती कायमची पुसायची?","Permanently delete all your saved data?")))return;try{localStorage.removeItem(KEY)}catch(e){}history.replaceState(null,"",location.pathname);location.reload()});
+
+document.documentElement.classList.add("js");
+if(S.profile)fill(S.profile);
+renderNotes();renderTopic();renderDocs();renderDl();renderHist();renderPapers();renderAll();
+setLang(S.lang);tab(resumeMock()?"mock":"daily");showStep(1);route();
+})();
+</script>
+</body>
+</html>
