@@ -27,7 +27,7 @@ No login, server or tracking. Answers stay in the visitor's browser (localStorag
 3. In the repository: Settings → Pages → Deploy from a branch → `main`, `/ (root)` → Save.
 4. Wait a few minutes and open the address GitHub shows.
 
-The page asks search engines not to list it (`noindex`). Remove that line in `index.html` if you want people to find it through search.
+Search engines are allowed to list the page. To hide it from search, add `<meta name="robots" content="noindex">` to the head of `index.html`.
 
 ## Before publishing
 
